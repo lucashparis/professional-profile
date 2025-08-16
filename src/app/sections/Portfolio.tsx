@@ -1,0 +1,124 @@
+import { useState, useMemo } from "react"
+import Image from "next/image"
+import { Button } from "@/components/ui/button"
+import {
+    Card,
+    CardContent,
+} from "@/components/ui/card"
+import { Separator } from "@/components/ui/separator"
+import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog"
+
+const services = [
+    { title: "Frontend Moderno", image: "/portfolio/reufy/agenda.jpg", categories: ["Plataforma B2B"] },
+    { title: "Frontend Moderno", image: "/portfolio/reufy/dashboard.jpg", categories: ["Plataforma B2B"] },
+    { title: "Frontend Moderno", image: "/portfolio/reufy/prontuario.jpg", categories: ["Plataforma B2B"] },
+    { title: "Frontend Moderno", image: "/portfolio/reufy/reufy-pay.jpg", categories: ["Integração", "Plataforma B2C"] },
+    { title: "Frontend Moderno", image: "/portfolio/reufy/landing-page.png", categories: ["Plataforma B2C"] },
+    { title: "Frontend Moderno", image: "/portfolio/reufy/professional.png", categories: ["Plataforma B2C"] },
+
+    { title: "Frontend Moderno", image: "/portfolio/uauh-cartoes/app.png", categories: ["Mobile / PWA", "Sustentação"] },
+    { title: "Frontend Moderno", image: "/portfolio/uauh-cartoes/plataforma.jpg", categories: ["Mobile / PWA", "Sustentação"] },
+
+    { title: "Frontend Moderno", image: "/portfolio/grupo-dbm/app.jpg", categories: ["Mobile / PWA"] },
+    { title: "Frontend Moderno", image: "/portfolio/grupo-dbm/colecao.jpg", categories: ["Mobile / PWA"] },
+    { title: "Frontend Moderno", image: "/portfolio/grupo-dbm/mforce-grade.jpg", categories: ["Mobile / PWA", "Plataforma B2B"] },
+    { title: "Frontend Moderno", image: "/portfolio/grupo-dbm/mapa-calor.jpg", categories: ["Mobile / PWA", "Plataforma B2B"] },
+    { title: "Frontend Moderno", image: "/portfolio/grupo-dbm/suporte.jpg", categories: ["Treinamento"] },
+
+    { title: "Frontend Moderno", image: "/portfolio/hype/app.jpg", categories: ["Mobile / PWA"] },
+    { title: "Frontend Moderno", image: "/portfolio/hype/dashboard.jpg", categories: ["Mobile / PWA", "Plataforma B2B"] },
+
+    { title: "Frontend Moderno", image: "/portfolio/ciapetro/metabase.png", categories: ["Data Science"] },
+];
+
+export default function Portfolio() {
+    const [selectedImage, setSelectedImage] = useState<string | null>(null)
+    const [selectedCategory, setSelectedCategory] = useState("Todos")
+    const [isFading, setIsFading] = useState(false)
+
+    const categories = useMemo(() => {
+        const all = services.flatMap(item => item.categories) // junta todos os arrays
+        return ["Todos", ...Array.from(new Set(all))]
+    }, [])
+
+    const filteredServices = useMemo(() => {
+        if (selectedCategory === "Todos") return services
+        return services.filter(service => service.categories.includes(selectedCategory))
+    }, [selectedCategory])
+
+    const handleCategoryChange = (category: string) => {
+        setIsFading(true)
+        setTimeout(() => {
+            setSelectedCategory(category)
+            setIsFading(false)
+        }, 300)
+    }
+
+    return (
+        <section className="max-w-[1280px] mx-auto bg-no-repeat bg-cover bg-center px-4 py-16" id="portfolio">
+            <div className="flex flex-col items-center gap-4 text-center mb-12">
+                <h6 className="text-2xl font-semibold">Portfolio</h6>
+                <div className="w-1/6 h-[3px] bg-primary">
+                    <Separator />
+                </div>
+                <p className="text-slate-500 text-lg max-w-2xl">
+                    Alguns de meus trabalhos que realizei até hoje
+                </p>
+            </div>
+
+            <div className="flex flex-wrap justify-center gap-3 mb-10">
+                {categories.map((category) => (
+                    <Button
+                        key={category}
+                        variant={selectedCategory === category ? "default" : "outline"}
+                        onClick={() => handleCategoryChange(category)}
+                        className="capitalize cursor-pointer"
+                    >
+                        {category}
+                    </Button>
+                ))}
+            </div>
+
+            <div className={`grid grid-cols-1 md:grid-cols-3 gap-6 transition-opacity duration-300 ${isFading ? "opacity-0" : "opacity-100"}`}>
+                {filteredServices.map(({ title, image, categories }, index) => (
+                    <Card
+                        key={index}
+                        className="overflow-hidden cursor-pointer group p-0 shadow-xl/30"
+                        onClick={() => setSelectedImage(image)}
+                    >
+                        <CardContent className="relative h-[420px] p-0">
+                            <div className="relative w-full h-full overflow-hidden">
+                                <Image
+                                    src={image}
+                                    alt={title}
+                                    fill
+                                    className="object-cover transition-transform duration-300 ease-in-out group-hover:scale-105"
+                                />
+                                <div className="absolute bottom-0 left-0 w-full bg-primary text-white p-3 bg-opacity-90 z-10">
+                                    <h4 className="text-md font-semibold">{title}</h4>
+                                    <p className="text-sm opacity-90">{categories.join(", ")}</p>
+                                </div>
+                            </div>
+                        </CardContent>
+                    </Card>
+                ))}
+            </div>
+
+            <Dialog open={!!selectedImage} onOpenChange={() => setSelectedImage(null)}>
+                <DialogContent className="p-0 min-w-4xl">
+                    <DialogTitle className="sr-only">Visualização da imagem</DialogTitle>
+                    {selectedImage && (
+                        <div className="relative w-full h-[70vh]">
+                            <Image
+                                src={selectedImage}
+                                alt="Visualização"
+                                fill
+                                className="object-contain rounded"
+                            />
+                        </div>
+                    )}
+                </DialogContent>
+            </Dialog>
+        </section>
+    )
+}
