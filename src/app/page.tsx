@@ -1,5 +1,6 @@
 'use client';
 
+import '../i18nify';
 import HomeSection from "./sections/Home";
 import FormationSection from "./sections/Formation";
 import ServicesSection from "./sections/Service";

@@ -1,27 +1,36 @@
-"use client";
-
 import { useState, useEffect } from "react";
+import Image from "next/image";
 import { Button } from "@/components/ui/button";
 import { Menu as MenuIcon, X } from "lucide-react";
 import { handleClick } from "@/utils/redirectWhatsapp";
 import { scrollToSection } from "@/utils/scrollToSection";
+import { useTranslation } from "react-i18next";
+import LanguageSelector from "../components/LanguageSelector";
 
 const MENU_HEIGHT = 40;
 
 export default function Menu() {
+    const { t, i18n } = useTranslation();
     const [isOpen, setIsOpen] = useState(false);
     const [activeSection, setActiveSection] = useState("home");
+    const [language, setLanguage] = useState(i18n.language || 'pt');
 
     const toggleMenu = () => setIsOpen((prev) => !prev);
     const closeMenu = () => setIsOpen(false);
+    const [isOpenLang, setIsOpenLang] = useState(false);
 
     const menuItems = [
-        { label: "Início", id: "home" },
-        { label: "Serviços", id: "services" },
-        { label: "Experiências", id: "experience" },
-        { label: "Portfolio", id: "portfolio" },
-        { label: "Feedback", id: "feedback" },
+        { label: t('menu.home'), id: "home" },
+        { label: t('menu.services'), id: "services" },
+        { label: t('menu.experience'), id: "experience" },
+        { label: t('menu.portfolio'), id: "portfolio" },
+        { label: t('menu.feedback'), id: "feedback" },
     ];
+
+    const changeLanguage = (lang: string) => {
+        i18n.changeLanguage(lang);
+        setLanguage(lang);
+    };
 
     useEffect(() => {
         const observer = new IntersectionObserver(
@@ -47,6 +56,16 @@ export default function Menu() {
         return () => observer.disconnect();
     }, []);
 
+    useEffect(() => {
+        const handleClickOutside = (event: MouseEvent) => {
+            const target = event.target as HTMLElement;
+            if (!target.closest(".language-dropdown")) {
+                setIsOpenLang(false);
+            }
+        };
+        document.addEventListener("click", handleClickOutside);
+        return () => document.removeEventListener("click", handleClickOutside);
+    }, []);
 
     return (
         <header className="fixed top-0 left-0 w-full z-50 bg-white shadow">
@@ -71,8 +90,11 @@ export default function Menu() {
                             {item.label}
                         </button>
                     ))}
+
+                    <LanguageSelector language={language} changeLanguage={changeLanguage} />
+
                     <Button className="cursor-pointer" onClick={handleClick}>
-                        Contato
+                        {t('menu.contact')}
                     </Button>
                 </nav>
 
@@ -99,8 +121,11 @@ export default function Menu() {
                         {item.label}
                     </button>
                 ))}
+
+                <LanguageSelector language={language} changeLanguage={changeLanguage} />
+
                 <Button className="cursor-pointer mt-2">
-                    Entrar em Contato
+                    {t('menu.contact')}
                 </Button>
             </div>
         </header>

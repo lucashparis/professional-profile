@@ -1,0 +1,234 @@
+{
+    "menu": {
+        "home": "Home",
+        "services": "Services",
+        "experience": "Experience",
+        "portfolio": "Portfolio",
+        "feedback": "Feedback",
+        "contact": "Contact",
+        "language": "PT"
+    },
+    "home": {
+        "role": "Technology Leader",
+        "i'am": "I am Lucas Paris",
+        "description": "Senior Fullstack Developer with over 6 years of experience building scalable and high-performance web solutions in both B2B and B2C environments. Specialist in JavaScript and its frameworks, focusing on performance, maintainability, and modular architecture. Experienced in best practices such as Clean Code. Solid experience in complex integrations, technical leadership, and agile sprint planning. Collaborates with multidisciplinary teams, emphasizing clear communication, value delivery, and continuous improvement.",
+        "subDescription": "Active member and content creator for a community of over 319,000 members dedicated to JavaScript and its technologies.",
+        "buttonContact": "Hire Me",
+        "CVButton": "Download CV"
+    },
+    "formation": {
+        "title": "Academic Formation",
+        "items": [
+            {
+                "title": "Postgraduate in",
+                "emphasis": "Software Engineering",
+                "institution": "FACEC | Ongoing"
+            },
+            {
+                "title": "Postgraduate in",
+                "emphasis": "Data Science",
+                "institution": "Unicesumar | 05/2025"
+            },
+            {
+                "title": "Bachelor in",
+                "emphasis": "Analysis and Systems Development",
+                "institution": "UNIPAR - Universidade Paranaense | 12/2020"
+            }
+        ],
+        "portfolioButton": "View Portfolio"
+    },
+    "services": {
+        "title": "HOW CAN I HELP YOU?",
+        "subtitle": "Comprehensively across all phases of the web development cycle, delivering scalable, high-performance solutions aligned with the best agile practices.",
+        "items": [
+            {
+                "title": "Modern Frontend",
+                "description": "Rich and accessible interfaces",
+                "content": "Development of reactive UIs with React, Next.js and Tailwind, ensuring performance, SEO, and great user experience.",
+                "cta": "View Portfolio"
+            },
+            {
+                "title": "APIs & Back-end",
+                "description": "Scalable and secure",
+                "content": "Creation of REST APIs in Node.js and Python with authentication and security best practices.",
+                "cta": "View Portfolio"
+            },
+            {
+                "title": "Mobile & PWAs",
+                "description": "Responsive apps",
+                "content": "Mobile-first and Progressive Web Apps delivering a native-like experience on any device.",
+                "cta": "View Portfolio"
+            },
+            {
+                "title": "Technical Consulting for Agile Teams",
+                "description": "Continuous improvement",
+                "content": "Specialized support for agile teams, promoting best technical practices with methodologies like Scrum and Kanban, accelerating the development cycle.",
+                "cta": "View Portfolio"
+            },
+            {
+                "title": "Data Processing",
+                "description": "Efficient processing",
+                "content": "Solutions for handling, migrating and integrating large volumes of data securely and with high performance.",
+                "cta": "View Portfolio"
+            },
+            {
+                "title": "BI (Business Intelligence)",
+                "description": "Visual insights",
+                "content": "Creation of interactive dashboards and dynamic charts to facilitate analysis and data-driven decision-making.",
+                "cta": "View Portfolio"
+            }
+        ]
+    },
+    "timeline": {
+        "title": "PROFESSIONAL JOURNEY",
+        "subtitle": "I turn technical challenges into tangible results, delivering integrated systems that streamline processes and enhance user satisfaction.",
+        "button": {
+            "showMore": "Show all",
+            "showLess": "Show less",
+            "expand": "Read more",
+            "collapse": "Show less"
+        },
+        "experiences": [
+            {
+                "date": "2023 - Present",
+                "title": "Senior FullStack Developer",
+                "company": "Reufy · Rio Grande do Sul, Brazil",
+                "description": [
+                    "Lead developer for B2B and B2C platforms in the healthcare sector.",
+                    "Technical leadership of the development team.",
+                    "Responsible for code reviews and definition of best practices.",
+                    "Involved in delivery planning and estimation.",
+                    "Development of scalable web applications focused on performance and security."
+                ],
+                "side": "right"
+            },
+            {
+                "date": "2022 - 2023",
+                "title": "Mid-level FullStack Developer",
+                "company": "Ciapetro Fuel Distribution · Cianorte, Brazil",
+                "description": [
+                    "Developed modern user interfaces using React and Tailwind.",
+                    "Integrated with financial RESTful APIs.",
+                    "Requirement gathering and analysis with business stakeholders."
+                ],
+                "side": "left"
+            }
+        ]
+    },
+    "feedback": {
+        "title": "Feedback",
+        "subtitle": "Reviews from great professionals I've collaborated with",
+        "prev": "Previous",
+        "next": "Next",
+        "reviews": [
+            {
+                "image": "/feedback/leandro-missel.jpg",
+                "professional": "Leandro Missel",
+                "role": "Senior Software Engineer",
+                "date": "July 2024",
+                "comment": "Lucas is a dedicated professional and cares about product quality. He has excellent interpersonal skills and a strong grasp of technologies like JavaScript, React, and Angular. He successfully completed many tasks when we worked together, notably handling scheduling events."
+            },
+            {
+                "image": "/feedback/everton-levi.jpg",
+                "professional": "Everton Levi",
+                "role": "Full Stack Engineer",
+                "date": "June 2024",
+                "comment": "Lucas possesses an impressive skill set. In terms of hard skills, he is extremely curious and always committed to understanding the technologies and challenges he works with. Regarding soft skills, Lucas stands out as a true team player. He communicates effectively and demonstrates strong ownership of projects. Teams with Lucas gain a dedicated and versatile contributor committed to achieving excellence."
+            },
+            {
+                "image": "/feedback/willinghan-tomaz.jpg",
+                "professional": "Willinghan B. Tomaz",
+                "role": "Fullstack Software Engineer",
+                "date": "February 2024",
+                "comment": "I worked with Lucas Paris on the same project, both acting as Fullstack Developers. Lucas is extremely professional with broad knowledge in React, Node, Next, Typescript, MongoDB, NestJS, and Angular, the technologies we worked with together. I noticed his ability and ease in solving problems. Furthermore, he is very organized and reliable."
+            },
+            {
+                "image": "/feedback/alexandre-silva.jpg",
+                "professional": "Alexandre Silva",
+                "role": "Head of Technology",
+                "date": "August 2023",
+                "comment": "Lucas is an exceptional and talented professional. During his time as a full stack developer with us, he demonstrated remarkable passion for technology and unmatched dedication to excellence. What sets him apart is his collaboration and communication skills. He is a team member always willing to share knowledge, assist colleagues, and find innovative solutions for technical challenges. He can explain technical concepts clearly and concisely, especially in multidisciplinary projects. Highly committed and reliable. Always attentive to details, his results-oriented mindset makes him a valuable asset to any development team. In short, I recommend Lucas without hesitation for any team or project seeking a passionate, competent, and committed full stack developer."
+            },
+            {
+                "image": "/feedback/edinaldo-luiz.jpg",
+                "professional": "Edinaldo Luiz dos Santos",
+                "role": "Accounting Supervisor",
+                "date": "May 2023",
+                "comment": "Lucas is an excellent professional. I have worked with him and had direct contact with his skills and knowledge. He is highly dedicated, understands well what is asked, and knows how to implement it. Based on the technological scenario, he has a lot of knowledge and vision of what needs to be created or improved. I consider him a top-notch professional."
+            },
+            {
+                "image": "/feedback/lucas-emanuel.jpg",
+                "professional": "Lucas Lima",
+                "role": "General Manager | Project Manager | Team Lead",
+                "date": "December 2022",
+                "comment": "Lucas is an outstanding professional. I had the opportunity and pleasure to work alongside him. Lucas was an excellent mentor, able to guide and assist efficiently thanks to his ability to transmit knowledge. Technically, he is one of the best I have seen in the job market. Extremely organized, disciplined, and diligent, he can think of solutions and solve any problem that arises. Passionate about what he does, he is always seeking new knowledge and professional growth. Any team with him is privileged."
+            },
+            {
+                "image": "/feedback/bruno-heringer.jpg",
+                "professional": "Bruno Heringer",
+                "role": "Business Analyst",
+                "date": "July 2022",
+                "comment": "I had the opportunity to learn and improve my skills with Lucas, as well as gain experience working alongside him and through my professional growth. Excellent professional! He is an important member of any team."
+            },
+            {
+                "image": "/feedback/wellington-canela.jpg",
+                "professional": "Wellington Canela",
+                "role": "Accountant - Corporate Analyst",
+                "date": "February 2022",
+                "comment": "Lucas has strong technical skills and an excellent strategic and business vision. Additionally, he has fundamental personal qualities such as strength, resilience, empathy, friendliness, and excellent problem-solving and communication skills. I worked with him in Hackathons and consider him highly capable of continuing to evolve professionally, being a valuable asset to any organization."
+            },
+            {
+                "image": "/feedback/jean-vitor.jpg",
+                "professional": "Jean Vitor",
+                "role": "Backend GoLang Developer",
+                "date": "January 2022",
+                "comment": "Lucas guided me as soon as I joined the company, being a mentor and helping in everything necessary to get familiarized. Even in different departments, his dedication and effort were evident. Lucas is a great colleague, always willing to teach and share his knowledge, with excellent didactics and commitment."
+            },
+            {
+                "image": "/feedback/rodrigo-testa.jpg",
+                "professional": "Rodrigo Silva Testa",
+                "role": "Implementation Analyst",
+                "date": "August 2021",
+                "comment": "Lucas is an excellent professional, attentive and committed. I had the great pleasure of working alongside someone who does what he loves with passion, showing dedication and effort, always seeking the best for himself and everyone around him."
+            },
+            {
+                "image": "/feedback/eduardo-pires.jpg",
+                "professional": "Eduardo Pires Lucio",
+                "role": "Full Stack Developer",
+                "date": "August 2021",
+                "comment": "Lucas has strong technical skills and is extremely dedicated in everything he does. Additionally, he demonstrates resilience, empathy, friendliness, excellent communication, and great teamwork abilities."
+            },
+            {
+                "image": "/feedback/alex-silva.jpg",
+                "professional": "Alex Silva",
+                "role": "Full Stack Developer",
+                "date": "August 2021",
+                "comment": "Lucas has remarkable learning and development speed, maintains great relationships with those around him, always willing to help. Excellent reasoning and ability to absorb information. Team spirit, an outstanding professional."
+            },
+            {
+                "image": "/feedback/marcio-satin.jpg",
+                "professional": "Marcio Satin",
+                "role": "Software Engineer",
+                "date": "June 2021",
+                "comment": "Always striving to improve every day. Dedicated professional, thinking of the team. Great logic, collaborative, with excellent communication. Teamwork is commendable. Highly recommended professional."
+            },
+            {
+                "image": "/feedback/diego-carreira.jpg",
+                "professional": "Diego Carreira",
+                "role": "Frontend Engineer",
+                "date": "March 2021",
+                "comment": "Lucas is dedicated, quickly assimilates knowledge, and evolves rapidly. Very organized and always delivers high-quality work. Excellent interpersonal skills."
+            },
+            {
+                "image": "/feedback/thales-ribeiro.jpg",
+                "professional": "Thales S Ribeiro",
+                "role": "Manager, Customer Success",
+                "date": "August 2025",
+                "comment": "I had the opportunity to work with Lucas Paris on various software development projects, and I can say he is highly competent, committed, and innovative. His ability to understand complex problems and propose efficient solutions is remarkable, always applying best engineering practices and keeping clean, well-structured code. Besides his technical skills, Lucas demonstrates excellent communication and team collaboration, contributing to a productive and motivating work environment. His proactivity and attention to detail ensure consistent high-quality results. I strongly recommend Lucas for any challenge involving software development, system architecture, and technological innovation."
+            }
+        ]
+    },
+    "footer": {
+        "rightsReserved": "All rights reserved."
+    }
+}
