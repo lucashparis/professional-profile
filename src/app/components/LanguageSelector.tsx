@@ -31,7 +31,7 @@ export default function LanguageSelector({ language, changeLanguage }: LanguageS
                     <Image
                         src={language === "pt" ? "/language/brazil.png" : "/language/english.png"}
                         alt="Bandeira"
-                        width={20}
+                        width={26}
                         height={20}
                     />
                     <span className="ml-2">{language.toUpperCase()}</span>
@@ -50,7 +50,7 @@ export default function LanguageSelector({ language, changeLanguage }: LanguageS
                             setIsOpen(false);
                         }}
                     >
-                        <Image src="/language/brazil.png" alt="PT" width={20} height={20} />
+                        <Image src="/language/brazil.png" alt="PT" width={26} height={20} />
                         <span className="ml-2">PT</span>
                     </button>
                     <button
@@ -60,7 +60,7 @@ export default function LanguageSelector({ language, changeLanguage }: LanguageS
                             setIsOpen(false);
                         }}
                     >
-                        <Image src="/language/english.png" alt="EN" width={20} height={20} />
+                        <Image src="/language/english.png" alt="EN" width={26} height={20} />
                         <span className="ml-2">EN</span>
                     </button>
                 </div>

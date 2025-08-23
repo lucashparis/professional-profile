@@ -1,27 +1,53 @@
+import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { ThemeProvider } from "@/components/theme-provider";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
+const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
+const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"] });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
+export const metadata: Metadata = {
+  title: {
+    default: "Lucas Paris | Desenvolvedor Fullstack",
+    template: "%s | Lucas Paris",
+  },
+  description: "Sou Lucas Paris, desenvolvedor fullstack sênior em Cianorte-PR. Crio soluções escaláveis e eficientes para web",
+  keywords: [
+    "Desenvolvedor Fullstack",
+    "Desenvolvedor Frontend",
+    "Desenvolvedor Backend",
+    "Desenvolvedor React",
+    "Desenvolvedor Next.js",
+    "Desenvolvedor Node.js",
+    "Desenvolvedor Cianorte",
+    "Software escalável",
+    "Lucas Paris JavaScript",
+    "Lucas Paris TypeScript",
+    "Cianorte",
+  ],
+  authors: [{ name: "Lucas Paris" }],
+  openGraph: {
+    title: "Lucas Paris | Desenvolvedor Fullstack",
+    description: "Portfólio profissional de Lucas Paris, desenvolvedor fullstack sênior em Cianorte-PR.",
+    url: "https://seudominio.com",
+    siteName: "Lucas Paris",
+    images: [
+      {
+        url: "/banner.png",
+        width: 1200,
+        height: 630,
+        alt: "Lucas Paris - Desenvolvedor Fullstack",
+      },
+    ],
+    locale: "pt_BR",
+    type: "website",
+  },
+};
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" suppressHydrationWarning>
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
+    <html lang="pt-BR" suppressHydrationWarning>
+      <body className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
         <ThemeProvider
           attribute="class"
           defaultTheme="system"

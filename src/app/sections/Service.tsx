@@ -41,7 +41,7 @@ export default function ServicesSection() {
         >
             <div className="max-w-[1280px] px-4 md:px-[118px] bg-no-repeat bg-cover bg-center py-16">
                 <div className="flex flex-col items-center gap-4 text-center mb-12">
-                    <h6 className="text-2xl font-semibold">{t("services.title")}</h6>
+                    <h2 className="text-2xl font-semibold">{t("services.title")}</h2>
                     <div className="w-1/6 h-[3px] bg-primary">
                         <Separator />
                     </div>

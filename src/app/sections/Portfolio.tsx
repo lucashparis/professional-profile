@@ -57,7 +57,7 @@ export default function Portfolio() {
     return (
         <section className="max-w-[1280px] mx-auto bg-no-repeat bg-cover bg-center px-4 py-16" id="portfolio">
             <div className="flex flex-col items-center gap-4 text-center mb-12">
-                <h6 className="text-2xl font-semibold">Portfolio</h6>
+                <h2 className="text-2xl font-semibold">Portfolio</h2>
                 <div className="w-1/6 h-[3px] bg-primary">
                     <Separator />
                 </div>
@@ -95,8 +95,8 @@ export default function Portfolio() {
                                     className="object-cover transition-transform duration-300 ease-in-out group-hover:scale-105"
                                 />
                                 <div className="absolute bottom-0 left-0 w-full bg-primary text-white p-3 bg-opacity-90 z-10">
-                                    <h4 className="text-md font-semibold">{title}</h4>
-                                    <p className="text-sm opacity-90">{categories.join(", ")}</p>
+                                    <h3 className="text-md text-[#0a101e] font-semibold">{title}</h3>
+                                    <p className="text-sm text-[#0a101e] opacity-90">{categories.join(", ")}</p>
                                 </div>
                             </div>
                         </CardContent>

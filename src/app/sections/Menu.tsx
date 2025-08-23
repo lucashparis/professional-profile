@@ -17,7 +17,6 @@ export default function Menu() {
 
     const toggleMenu = () => setIsOpen((prev) => !prev);
     const closeMenu = () => setIsOpen(false);
-    const [isOpenLang, setIsOpenLang] = useState(false);
 
     const menuItems = [
         { label: t('menu.home'), id: "home" },
@@ -54,17 +53,7 @@ export default function Menu() {
         });
 
         return () => observer.disconnect();
-    }, []);
-
-    useEffect(() => {
-        const handleClickOutside = (event: MouseEvent) => {
-            const target = event.target as HTMLElement;
-            if (!target.closest(".language-dropdown")) {
-                setIsOpenLang(false);
-            }
-        };
-        document.addEventListener("click", handleClickOutside);
-        return () => document.removeEventListener("click", handleClickOutside);
+        // eslint-disable-next-line react-hooks/exhaustive-deps
     }, []);
 
     return (

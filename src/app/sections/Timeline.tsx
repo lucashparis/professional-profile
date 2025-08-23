@@ -29,7 +29,7 @@ export default function TimelineSection() {
     return (
         <section id="experience" className="max-w-[1280px] mx-auto px-4 py-20">
             <div className="text-center mb-12">
-                <h6 className="text-2xl font-semibold uppercase">{t("timeline.title")}</h6>
+                <h2 className="text-2xl font-semibold uppercase">{t("timeline.title")}</h2>
                 <p className="mt-2">{t("timeline.subtitle")}</p>
             </div>
 
@@ -54,7 +54,7 @@ export default function TimelineSection() {
                                 </div>
 
                                 <Card className={`shadow-md border border-slate-200 rounded-lg p-6 relative z-20 gap-2 ${exp.side === "left" ? "md:mr-6" : "md:ml-6"}`}>
-                                    <h4 className="text-lg font-semibold">{exp.title}</h4>
+                                    <h3 className="text-lg font-semibold">{exp.title}</h3>
                                     <p className="text-sm mb-2">{exp.company}</p>
 
                                     {descriptionToShow.map((topic, i) => (
