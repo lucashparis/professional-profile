@@ -42,7 +42,7 @@ export default function LanguageSelector({ language, changeLanguage }: LanguageS
             </button>
 
             {isOpen && (
-                <div className="absolute mt-1 right-0 w-full bg-white border rounded shadow-lg z-50">
+                <div className="absolute mt-1 right-0 w-full bg-background border rounded shadow-lg z-50">
                     <button
                         className="flex items-center w-full px-2 py-1 hover:bg-gray-100 cursor-pointer"
                         onClick={() => {

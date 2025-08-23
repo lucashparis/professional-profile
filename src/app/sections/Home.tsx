@@ -17,10 +17,10 @@ export default function HomeSection() {
             <div className="flex flex-col gap-4">
                 <h6 className="text-lg font-semibold">{t('home.role')}</h6>
                 <h2 className="text-3xl font-bold mb-4 text-primary">{t("home.i'am")}</h2>
-                <p className="text-slate-500 text-lg">
+                <p className="text-lg">
                     {t('home.description')}
                 </p>
-                <p className="text-slate-500 text-lg">
+                <p className="text-lg">
                     {t('home.subDescription')}
                 </p>
 

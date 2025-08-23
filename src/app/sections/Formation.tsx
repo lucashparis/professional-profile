@@ -29,7 +29,7 @@ export default function FormationSection() {
                             {item.title}{" "}
                             <span className="text-primary font-medium">{item.emphasis}</span>
                         </p>
-                        <p className="text-slate-500">{item.institution}</p>
+                        <p>{item.institution}</p>
                     </div>
                 ))}
 

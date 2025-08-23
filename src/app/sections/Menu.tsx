@@ -1,11 +1,11 @@
 import { useState, useEffect } from "react";
-import Image from "next/image";
 import { Button } from "@/components/ui/button";
 import { Menu as MenuIcon, X } from "lucide-react";
 import { handleClick } from "@/utils/redirectWhatsapp";
 import { scrollToSection } from "@/utils/scrollToSection";
 import { useTranslation } from "react-i18next";
 import LanguageSelector from "../components/LanguageSelector";
+import { ModeToggle } from "@/components/ModeToggle";
 
 const MENU_HEIGHT = 40;
 
@@ -68,7 +68,7 @@ export default function Menu() {
     }, []);
 
     return (
-        <header className="fixed top-0 left-0 w-full z-50 bg-white shadow">
+        <header className="fixed top-0 left-0 w-full z-50 bg-background-secondary shadow">
             <div className="max-w-[1280px] h-[80px] px-4 mx-auto flex items-center justify-between">
                 <h1
                     className="text-3xl font-semibold cursor-pointer"
@@ -84,7 +84,7 @@ export default function Menu() {
                             onClick={() => scrollToSection(item.id)}
                             className={`cursor-pointer transition-colors ${activeSection === item.id
                                 ? "text-primary"
-                                : "text-gray-700 hover:text-primary"
+                                : "hover:text-primary"
                                 }`}
                         >
                             {item.label}
@@ -103,10 +103,11 @@ export default function Menu() {
                         {isOpen ? <X size={28} /> : <MenuIcon size={28} />}
                     </button>
                 </div>
+                <ModeToggle />
             </div>
 
             <div
-                className={`md:hidden bg-white shadow-lg flex flex-col px-4 overflow-hidden transition-all duration-300 ${isOpen ? "max-h-[500px] py-6" : "max-h-0 py-0"
+                className={`md:hidden bg-background shadow-lg flex flex-col px-4 overflow-hidden transition-all duration-300 ${isOpen ? "max-h-[500px] py-6" : "max-h-0 py-0"
                     }`}
             >
                 {menuItems.map((item) => (
@@ -115,7 +116,7 @@ export default function Menu() {
                         onClick={() => scrollToSection(item.id, closeMenu)}
                         className={`transition-colors text-left py-2 ${activeSection === item.id
                             ? "text-primary"
-                            : "text-gray-700 hover:text-primary"
+                            : "over:text-primary"
                             }`}
                     >
                         {item.label}

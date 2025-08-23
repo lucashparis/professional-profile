@@ -12,7 +12,7 @@
         "role": "Líder de Tecnologia",
         "i'am": "Eu Sou Lucas Paris",
         "description": "Desenvolvedor Fullstack Sênior com mais de 6 anos de experiência na criação de soluções web escaláveis e performáticas em ambientes B2B e B2C. Especialista em JavaScript e seus frameworks, com foco em performance, manutenibilidade e arquitetura modular. Atuação com boas práticas como Clean Code. Experiência sólida em integrações complexas, liderança técnica e planejamento de sprints ágeis. Colabora com equipes multidisciplinares, prezando por comunicação clara, entrega de valor e melhoria contínua.",
-        "subDescription": "Membro ativo e criador de conteúdo para comunidade com mais de 319 mil integrantes dedicada a JavaScript e suas tecnologias.",
+        "subDescription": "Membro ativo e criador de conteúdo para comunidade com mais de 321 mil integrantes dedicada a JavaScript e suas tecnologias.",
         "buttonContact": "Contratar",
         "CVButton": "Baixar Currículo"
     },
@@ -94,11 +94,16 @@
                 "title": "Desenvolvedor FullStack Sênior",
                 "company": "Reufy · Rio Grande do Sul",
                 "description": [
-                    "Líder no desenvolvimento de plataformas B2B e B2C voltadas para o setor da saúde...",
-                    "Liderança técnica do time de desenvolvimento...",
-                    "Responsável pelas revisões de código...",
-                    "Atuação no planejamento e mensuração de prazos...",
-                    "Desenvolvimento de aplicações web escaláveis..."
+                    "Líder no desenvolvimento de plataformas B2B e B2C voltadas para o setor da saúde, contribuindo para um aumento de 37% na eficiência operacional e melhoria da experiência do usuário, com foco em desempenho, usabilidade e confiabilidade.",
+                    "Liderança técnica do time de desenvolvimento, orientando decisões arquiteturais, promovendo o alinhamento entre as equipes de tecnologia e negócio, e garantindo a evolução contínua por meio de mentorias, sessões de pair programming e disseminação de boas práticas.",
+                    "Responsável pelas revisões de código de novas funcionalidades e ajustes, assegurando qualidade e aderência às boas práticas.",
+                    "Atuação no planejamento e mensuração de prazos, com 80% de assertividade na construção de épicos e estimativas.",
+                    "Desenvolvimento de aplicações web escaláveis com React, Angular, Node.js, TypeScript e JavaScript, resultando em mais de 100% de ganho de performance por meio de arquitetura modular e princípios de Clean Code.",
+                    "Criação de biblioteca customizada para prescrição médica integrada ao prontuário eletrônico, aumentando em 45% a adesão ao recebimento digital e otimizando o fluxo de prescrições.",
+                    "Melhoria na agenda médica, reduzindo em 32% os conflitos de agendamento e aumentando a eficiência operacional.",
+                    "Atualização contínua das tecnologias utilizadas, garantindo compatibilidade, segurança e estabilidade das aplicações.",
+                    "Implementação de um processo de onboarding dinâmico, que elevou em 55% a taxa de conclusão de cadastro para novos usuários.",
+                    "Integração com hubs de pagamento (Asaas, Reufy Pay), automatizando fluxos financeiros."
                 ],
                 "side": "right"
             },
@@ -107,11 +112,27 @@
                 "title": "Desenvolvedor FullStack Pleno",
                 "company": "Ciapetro Distribuidora de Combustiveis Ltda · Cianorte",
                 "description": [
-                    "Desenvolvimento de interfaces modernas com React e Tailwind.",
-                    "Integração com APIs financeiras RESTful.",
-                    "Análise e levantamento de requisitos..."
+                    "Análise e levantamento de requisitos, liderando a definição de mais de 10 sprints e roadmaps estratégicos que aumentaram em 27% a eficiência na entrega de projetos.",
+                    "Desenvolvimento de sistemas para o setor de distribuição de combustíveis e energia renovável, utilizando Node.js, Python, Next.js, React.js, React Native, TypeScript e JavaScript, com foco na integração de dados com plataformas ERP e BI, aumentando em 15% a precisão dos relatórios operacionais.",
+                    "Funcionalidades que elevaram a eficiência operacional em até 30%, aplicando práticas de SQL e PostgreSQL para consultas de alta performance.",
+                    "Responsável pela manutenção e evolução de aplicações do grupo, incluindo os aplicativos APP Uauh Cartões e APP Uauh Representantes, desenvolvidos com React Native, além do site institucional da marca.",
+                    "Integração de novos métodos de pagamento, resolução de falhas críticas e otimização de processos, gerando um aumento de 25% na experiência do usuário e de 15% na taxa de conversão.",
+                    "Metodologia de trabalho baseada em Scrum, com forte participação em reuniões de planejamento, review e retrospectivas."
                 ],
                 "side": "left"
+            },
+            {
+                "date": "2019 - 2022",
+                "title": "Desenvolvedor FullStack Junior",
+                "company": "Grupo DBM de Tecnologia · Cianorte",
+                "description": [
+                    "Integrações com APIs REST e ERPs do setor têxtil, como TOTVS e Linx, automatizando sincronizações de pedidos, consultas de estoque e outras operações comerciais.",
+                    "Funcionalidades para alterações em lote, reduzindo em 40% o tempo de sincronização de dados salvos offline por representantes comerciais.",
+                    "Ativamente de implantações, visitas técnicas e treinamentos, contribuindo para uma redução de 50% no tempo médio de ativação de novos clientes.",
+                    "Versionamento e nas atualizações periódicas das aplicações, elevando a satisfação dos usuários de 42% para 80%, com base em métricas internas.",
+                    "Layouts e interfaces do sistema para facilitar fluxos de criação de novos clientes, otimizando a experiência do usuário em ambientes mobile e web."
+                ],
+                "side": "rigth"
             }
         ]
     },

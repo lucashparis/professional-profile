@@ -37,7 +37,7 @@ export default function Portfolio() {
     const [isFading, setIsFading] = useState(false)
 
     const categories = useMemo(() => {
-        const all = services.flatMap(item => item.categories) // junta todos os arrays
+        const all = services.flatMap(item => item.categories)
         return ["Todos", ...Array.from(new Set(all))]
     }, [])
 
@@ -61,7 +61,7 @@ export default function Portfolio() {
                 <div className="w-1/6 h-[3px] bg-primary">
                     <Separator />
                 </div>
-                <p className="text-slate-500 text-lg max-w-2xl">
+                <p className="text-lg max-w-2xl">
                     Alguns de meus trabalhos que realizei até hoje
                 </p>
             </div>

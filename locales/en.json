@@ -12,7 +12,7 @@
         "role": "Technology Leader",
         "i'am": "I am Lucas Paris",
         "description": "Senior Fullstack Developer with over 6 years of experience building scalable and high-performance web solutions in both B2B and B2C environments. Specialist in JavaScript and its frameworks, focusing on performance, maintainability, and modular architecture. Experienced in best practices such as Clean Code. Solid experience in complex integrations, technical leadership, and agile sprint planning. Collaborates with multidisciplinary teams, emphasizing clear communication, value delivery, and continuous improvement.",
-        "subDescription": "Active member and content creator for a community of over 319,000 members dedicated to JavaScript and its technologies.",
+        "subDescription": "Active member and content creator for a community of over 321.511 members dedicated to JavaScript and its technologies.",
         "buttonContact": "Hire Me",
         "CVButton": "Download CV"
     },
@@ -92,26 +92,47 @@
             {
                 "date": "2023 - Present",
                 "title": "Senior FullStack Developer",
-                "company": "Reufy · Rio Grande do Sul, Brazil",
+                "company": "Reufy · Rio Grande do Sul",
                 "description": [
-                    "Lead developer for B2B and B2C platforms in the healthcare sector.",
-                    "Technical leadership of the development team.",
-                    "Responsible for code reviews and definition of best practices.",
-                    "Involved in delivery planning and estimation.",
-                    "Development of scalable web applications focused on performance and security."
+                    "Lead in the development of B2B and B2C platforms for the healthcare sector, contributing to a 37% increase in operational efficiency and improved user experience, with a focus on performance, usability, and reliability.",
+                    "Technical leadership of the development team, guiding architectural decisions, promoting alignment between technology and business teams, and ensuring continuous evolution through mentoring, pair programming sessions, and dissemination of best practices.",
+                    "Responsible for code reviews of new features and fixes, ensuring quality and adherence to best practices.",
+                    "Involved in planning and deadline estimation, achieving 80% accuracy in the construction of epics and estimates.",
+                    "Development of scalable web applications with React, Angular, Node.js, TypeScript, and JavaScript, resulting in over 100% performance gains through modular architecture and Clean Code principles.",
+                    "Creation of a custom library for medical prescription integrated with the electronic health record, increasing digital adoption by 45% and optimizing the prescription workflow.",
+                    "Improved medical scheduling, reducing scheduling conflicts by 32% and increasing operational efficiency.",
+                    "Continuous updates of the technologies used, ensuring compatibility, security, and stability of applications.",
+                    "Implementation of a dynamic onboarding process, raising the registration completion rate for new users by 55%.",
+                    "Integration with payment hubs (Asaas, Reufy Pay), automating financial workflows."
                 ],
                 "side": "right"
             },
             {
                 "date": "2022 - 2023",
-                "title": "Mid-level FullStack Developer",
-                "company": "Ciapetro Fuel Distribution · Cianorte, Brazil",
+                "title": "Mid-Level FullStack Developer",
+                "company": "Ciapetro Fuel Distribution Ltda · Cianorte",
                 "description": [
-                    "Developed modern user interfaces using React and Tailwind.",
-                    "Integrated with financial RESTful APIs.",
-                    "Requirement gathering and analysis with business stakeholders."
+                    "Requirements analysis and gathering, leading the definition of over 10 sprints and strategic roadmaps that increased project delivery efficiency by 27%.",
+                    "Development of systems for the fuel distribution and renewable energy sector, using Node.js, Python, Next.js, React.js, React Native, TypeScript, and JavaScript, with a focus on data integration with ERP and BI platforms, improving report accuracy by 15%.",
+                    "Features that enhanced operational efficiency by up to 30%, applying SQL and PostgreSQL practices for high-performance queries.",
+                    "Responsible for maintenance and evolution of the group’s applications, including the Uauh Cards App and Uauh Representatives App developed with React Native, as well as the company’s institutional website.",
+                    "Integration of new payment methods, resolution of critical issues, and process optimization, resulting in a 25% improvement in user experience and a 15% increase in conversion rate.",
+                    "Work methodology based on Scrum, with strong participation in planning, review, and retrospective meetings."
                 ],
                 "side": "left"
+            },
+            {
+                "date": "2019 - 2022",
+                "title": "Junior FullStack Developer",
+                "company": "Grupo DBM de Tecnologia · Cianorte",
+                "description": [
+                    "Integrations with REST APIs and ERPs in the textile sector, such as TOTVS and Linx, automating order synchronizations, stock queries, and other business operations.",
+                    "Features for batch updates, reducing by 40% the synchronization time of data saved offline by sales representatives.",
+                    "Active participation in deployments, technical visits, and training sessions, contributing to a 50% reduction in the average activation time of new clients.",
+                    "Versioning and periodic application updates, raising user satisfaction from 42% to 80%, based on internal metrics.",
+                    "System layouts and interfaces to streamline new client creation workflows, optimizing user experience in both mobile and web environments."
+                ],
+                "side": "right"
             }
         ]
     },

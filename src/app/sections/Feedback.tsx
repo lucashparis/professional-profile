@@ -3,6 +3,7 @@ import { Separator } from "@/components/ui/separator";
 import Image from "next/image";
 import { Button } from "@/components/ui/button";
 import { useTranslation } from "react-i18next";
+import { Card } from "@/components/ui/card";
 
 export default function Feedback() {
     const { t } = useTranslation();
@@ -54,30 +55,30 @@ export default function Feedback() {
     const currentFeedback = feedbacks[index];
 
     return (
-        <section className="flex justify-center" id="feedback" style={{ backgroundColor: '#e54c4c14' }}>
+        <section className="flex justify-center bg-background-secondary" id="feedback">
             <div className="max-w-[1280px] px-4 md:px-[118px] py-16">
                 <div className="flex flex-col items-center gap-4 text-center mb-12">
                     <h6 className="text-2xl font-semibold">{t("feedback.title")}</h6>
                     <div className="w-1/6 h-[3px] bg-primary">
                         <Separator />
                     </div>
-                    <p className="text-slate-500 text-lg max-w-2xl">{t("feedback.subtitle")}</p>
+                    <p className="text-lg max-w-2xl">{t("feedback.subtitle")}</p>
                 </div>
 
-                <div className="w-full max-w-3xl mx-auto flex flex-col items-center gap-6 p-6 border rounded-lg shadow-xl min-h-[400px] bg-white">
+                <Card className="w-full max-w-3xl mx-auto flex flex-col items-center gap-6 p-6 border rounded-lg shadow-xl min-h-[400px]">
                     <div className={`flex flex-col items-center w-full mt-4 transition-all duration-500 ease-in-out ${fade ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-2'}`}>
                         <Image src={currentFeedback.image} width={50} height={50} alt="foto de perfil" className="rounded-full mb-2" />
                         <p className="font-semibold">{currentFeedback.professional}</p>
-                        <p className="text-sm text-gray-600">{currentFeedback.role} - {currentFeedback.date}</p>
+                        <p className="text-sm">{currentFeedback.role} - {currentFeedback.date}</p>
                         <p className="text-lg italic whitespace-pre-line mt-6 text-center">{currentFeedback.comment}</p>
                     </div>
 
                     <div className="flex items-center justify-between w-full mt-6">
                         <Button variant="default" onClick={goPrev} className="capitalize cursor-pointer">{t("feedback.prev")}</Button>
-                        <span className="text-gray-700 font-medium">{index + 1} / {total}</span>
+                        <span className="font-medium">{index + 1} / {total}</span>
                         <Button variant="default" onClick={goNext} className="capitalize cursor-pointer">{t("feedback.next")}</Button>
                     </div>
-                </div>
+                </Card>
             </div>
         </section>
     );

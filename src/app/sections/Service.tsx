@@ -36,9 +36,8 @@ export default function ServicesSection() {
 
     return (
         <section
-            className="flex justify-center"
+            className="flex justify-center background-secondary"
             id="services"
-            style={{ backgroundColor: "#e54c4c14" }}
         >
             <div className="max-w-[1280px] px-4 md:px-[118px] bg-no-repeat bg-cover bg-center py-16">
                 <div className="flex flex-col items-center gap-4 text-center mb-12">
@@ -46,7 +45,7 @@ export default function ServicesSection() {
                     <div className="w-1/6 h-[3px] bg-primary">
                         <Separator />
                     </div>
-                    <p className="text-slate-500 text-lg max-w-2xl">
+                    <p className="text-lg max-w-2xl">
                         {t("services.subtitle")}
                     </p>
                 </div>
@@ -63,7 +62,7 @@ export default function ServicesSection() {
                                 </CardHeader>
 
                                 <CardContent className="flex-1">
-                                    <p className="text-slate-600">{item.content}</p>
+                                    <p>{item.content}</p>
                                 </CardContent>
 
                                 <CardFooter>
