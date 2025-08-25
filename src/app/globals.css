@@ -47,7 +47,7 @@
 :root {
   --radius: 0.625rem;
   --background: oklch(96.7% 0.001 286.375);
-  --background-secondary: oklch(96.8% 0.007 247.896);
+  --background-secondary: oklch(92% 0.004 286.32);
   --foreground: oklch(0.129 0.042 264.695);
   --card: oklch(96.7% 0.001 286.375);
   --card-foreground: oklch(0.129 0.042 264.695);
