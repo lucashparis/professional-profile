@@ -11,13 +11,13 @@ const services = [
     { title: "Sistema Financeiro", image: "/portfolio/reufy/financeiro.png", categories: ["Plataforma B2B"] },
     { title: "Prontuário Eletrônico", image: "/portfolio/reufy/prontuario.png", categories: ["Plataforma B2B"] },
     { title: "Pagamento Integrado", image: "/portfolio/reufy/reufy-pay.jpg", categories: ["Integração"] },
-    { title: "Agendamento de consultas Online", image: "/portfolio/reufy/landing-page.png", categories: ["Plataforma B2C", "Site"] },
-    { title: "Perfil público para Profissionais", image: "/portfolio/reufy/perfil-publico.png", categories: ["Plataforma B2C"] },
+    { title: "Agendamento de Consultas Online", image: "/portfolio/reufy/landing-page.png", categories: ["Plataforma B2C", "Site"] },
+    { title: "Perfil Público para Profissionais", image: "/portfolio/reufy/perfil-publico.png", categories: ["Plataforma B2C"] },
     { title: "Landing Page para Agendamentos", image: "/portfolio/reufy/professional.png", categories: ["Plataforma B2C"] },
-    { title: "Perfil Publico para Clinicas", image: "/portfolio/reufy/perfil-publico-clinica.png", categories: ["Plataforma B2C"] },
+    { title: "Perfil Público para Clínicas", image: "/portfolio/reufy/perfil-publico-clinica.png", categories: ["Plataforma B2C"] },
     { title: "Meios de Pagamento", image: "/portfolio/reufy/reufy-pay.webp", categories: ["Integração"] },
 
-    { title: "Uauh Cartões", image: "/portfolio/uauh-cartoes/app.png", categories: ["Mobile / PWA", "Sustentação"] },
+    { title: "Aplicativo Uauh Cartões", image: "/portfolio/uauh-cartoes/app.png", categories: ["Mobile / PWA", "Sustentação"] },
     { title: "Uauh Cartões Benefícios", image: "/portfolio/uauh-cartoes/plataforma.jpg", categories: ["Site", "Sustentação"] },
 
     { title: "Lista de Produtos", image: "/portfolio/grupo-dbm/app.jpg", categories: ["Mobile / PWA", "Plataforma B2B", "Sustentação"] },
