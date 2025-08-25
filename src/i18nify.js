@@ -16,14 +16,14 @@ i18n
     .use(initReactI18next)
     .init({
         resources,
-        debug: true,
+        debug: false,
         lng: 'pt',
         fallbackLng: 'pt',
         interpolation: {
             escapeValue: false,
         },
         react: {
-            wait: true,
+            useSuspense: true,
         },
     });
 
