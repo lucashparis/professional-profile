@@ -46,12 +46,12 @@
 
 :root {
   --radius: 0.625rem;
-  --background: oklch(1 0 0);
+  --background: oklch(96.7% 0.001 286.375);
   --background-secondary: #fdf1f1;
   --foreground: oklch(0.129 0.042 264.695);
-  --card: oklch(1 0 0);
+  --card: oklch(96.7% 0.001 286.375);
   --card-foreground: oklch(0.129 0.042 264.695);
-  --popover: oklch(1 0 0);
+  --popover: oklch(96.7% 0.001 286.375);
   --popover-foreground: oklch(0.129 0.042 264.695);
   --primary: oklch(0.63 0.19 24.4);
   --primary-foreground: oklch(0.984 0.003 247.858);

@@ -36,7 +36,7 @@ export default function ServicesSection() {
 
     return (
         <section
-            className="flex justify-center background-secondary"
+            className="flex justify-center bg-background-secondary"
             id="services"
         >
             <div className="max-w-[1280px] px-4 md:px-[118px] bg-no-repeat bg-cover bg-center py-16">

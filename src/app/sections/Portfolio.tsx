@@ -101,7 +101,7 @@ export default function Portfolio() {
                                     className="object-fill transition-transform duration-300 ease-in-out group-hover:scale-105"
                                 />
 
-                                <div className="absolute bottom-0 left-0 w-full bg-primary text-white p-3 bg-opacity-90 z-10">
+                                <div className="absolute bottom-0 left-0 w-full bg-primary dark:bg-background text-white p-3 z-10">
                                     <h3 className="text-md font-semibold">{title}</h3>
                                     <p className="text-sm opacity-90">{categories.join(", ")}</p>
                                 </div>
