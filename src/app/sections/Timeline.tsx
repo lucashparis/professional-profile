@@ -47,7 +47,7 @@ export default function TimelineSection() {
                                 className={`relative md:w-1/2 ${exp.side === "left" ? "md:self-start" : "md:self-end"}`}
                             >
                                 <div
-                                    className={`absolute top-1/2 -translate-y-1/2 z-30 p-1 rounded-full border border-slate-300 ${exp.side === "left" ? "right-0 translate-x-1/2" : "left-0 -translate-x-1/2"
+                                    className={`hidden md:block absolute top-1/2 -translate-y-1/2 z-30 p-1 rounded-full border border-slate-300 ${exp.side === "left" ? "right-0 translate-x-1/2" : "left-0 -translate-x-1/2"
                                         }`}
                                 >
                                     <Circle className="w-4 h-4 text-primary" />

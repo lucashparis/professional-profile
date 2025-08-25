@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
 import { Separator } from "@/components/ui/separator"
 import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog"
+import { X } from "lucide-react"
 
 const services = [
     { title: "Frontend Moderno", image: "/portfolio/reufy/agenda.png", categories: ["Plataforma B2B"] },
@@ -29,7 +30,7 @@ const services = [
     { title: "Frontend Moderno", image: "/portfolio/hype/dashboard.jpg", categories: ["Mobile / PWA", "Plataforma B2B"] },
 
     { title: "Frontend Moderno", image: "/portfolio/ciapetro/metabase.png", categories: ["Data Science"] },
-];
+]
 
 export default function Portfolio() {
     const [selectedImage, setSelectedImage] = useState<string | null>(null)
@@ -123,11 +124,24 @@ export default function Portfolio() {
             )}
 
             <Dialog open={!!selectedImage} onOpenChange={() => setSelectedImage(null)}>
-                <DialogContent className="p-0 min-w-4xl">
+                <DialogContent className="p-0 sm:max-w-4xl" showCloseButton={false}>
                     <DialogTitle className="sr-only">Visualização da imagem</DialogTitle>
+
+                    <button
+                        onClick={() => setSelectedImage(null)}
+                        className="cursor-pointer absolute top-3 right-3 z-50 bg-black/60 hover:bg-black/80 text-white p-2 rounded-full"
+                    >
+                        <X className="w-5 h-5" />
+                    </button>
+
                     {selectedImage && (
-                        <div className="relative w-full h-[70vh]">
-                            <Image src={selectedImage} alt="Visualização" fill className="object-contain rounded" />
+                        <div className="relative w-full h-[70vh] sm:h-[80vh]">
+                            <Image
+                                src={selectedImage}
+                                alt="Visualização"
+                                fill
+                                className="object-contain rounded"
+                            />
                         </div>
                     )}
                 </DialogContent>
