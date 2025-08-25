@@ -7,29 +7,29 @@ import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog"
 import { X } from "lucide-react"
 
 const services = [
-    { title: "Frontend Moderno", image: "/portfolio/reufy/agenda.png", categories: ["Plataforma B2B"] },
-    { title: "Frontend Moderno", image: "/portfolio/reufy/financeiro.png", categories: ["Plataforma B2B"] },
-    { title: "Frontend Moderno", image: "/portfolio/reufy/prontuario.png", categories: ["Plataforma B2B"] },
-    { title: "Frontend Moderno", image: "/portfolio/reufy/reufy-pay.jpg", categories: ["Integração", "Plataforma B2C"] },
-    { title: "Frontend Moderno", image: "/portfolio/reufy/landing-page.png", categories: ["Plataforma B2C"] },
-    { title: "Frontend Moderno", image: "/portfolio/reufy/perfil-publico.png", categories: ["Plataforma B2C"] },
-    { title: "Frontend Moderno", image: "/portfolio/reufy/professional.png", categories: ["Plataforma B2C"] },
-    { title: "Frontend Moderno", image: "/portfolio/reufy/perfil-publico-clinica.png", categories: ["Plataforma B2C"] },
-    { title: "Frontend Moderno", image: "/portfolio/reufy/reufy-pay.webp", categories: ["Plataforma B2C"] },
+    { title: "Agenda Online", image: "/portfolio/reufy/agenda.png", categories: ["Plataforma B2B"] },
+    { title: "Sistema Financeiro", image: "/portfolio/reufy/financeiro.png", categories: ["Plataforma B2B"] },
+    { title: "Prontuário Eletrônico", image: "/portfolio/reufy/prontuario.png", categories: ["Plataforma B2B"] },
+    { title: "Pagamento Integrado", image: "/portfolio/reufy/reufy-pay.jpg", categories: ["Integração"] },
+    { title: "Agendamento de consultas Online", image: "/portfolio/reufy/landing-page.png", categories: ["Plataforma B2C", "Site"] },
+    { title: "Perfil público para Profissionais", image: "/portfolio/reufy/perfil-publico.png", categories: ["Plataforma B2C"] },
+    { title: "Landing Page para Agendamentos", image: "/portfolio/reufy/professional.png", categories: ["Plataforma B2C"] },
+    { title: "Perfil Publico para Clinicas", image: "/portfolio/reufy/perfil-publico-clinica.png", categories: ["Plataforma B2C"] },
+    { title: "Meios de Pagamento", image: "/portfolio/reufy/reufy-pay.webp", categories: ["Integração"] },
 
-    { title: "Frontend Moderno", image: "/portfolio/uauh-cartoes/app.png", categories: ["Mobile / PWA", "Sustentação"] },
-    { title: "Frontend Moderno", image: "/portfolio/uauh-cartoes/plataforma.jpg", categories: ["Mobile / PWA", "Sustentação"] },
+    { title: "Uauh Cartões", image: "/portfolio/uauh-cartoes/app.png", categories: ["Mobile / PWA", "Sustentação"] },
+    { title: "Uauh Cartões Benefícios", image: "/portfolio/uauh-cartoes/plataforma.jpg", categories: ["Site", "Sustentação"] },
 
-    { title: "Frontend Moderno", image: "/portfolio/grupo-dbm/app.jpg", categories: ["Mobile / PWA"] },
-    { title: "Frontend Moderno", image: "/portfolio/grupo-dbm/colecao.png", categories: ["Mobile / PWA"] },
-    { title: "Frontend Moderno", image: "/portfolio/grupo-dbm/mforce-grade.png", categories: ["Mobile / PWA", "Plataforma B2B"] },
-    { title: "Frontend Moderno", image: "/portfolio/grupo-dbm/mapa-calor.png", categories: ["Mobile / PWA", "Plataforma B2B"] },
-    { title: "Frontend Moderno", image: "/portfolio/grupo-dbm/suporte.jpg", categories: ["Treinamento"] },
+    { title: "Lista de Produtos", image: "/portfolio/grupo-dbm/app.jpg", categories: ["Mobile / PWA", "Plataforma B2B", "Sustentação"] },
+    { title: "Catálogo de Vestuário", image: "/portfolio/grupo-dbm/colecao.png", categories: ["Mobile / PWA", "Plataforma B2B", "Sustentação"] },
+    { title: "Grade de Pedidos", image: "/portfolio/grupo-dbm/mforce-grade.png", categories: ["Mobile / PWA", "Plataforma B2B", "Sustentação"] },
+    { title: "Mapa de Calor", image: "/portfolio/grupo-dbm/mapa-calor.png", categories: ["Mobile / PWA", "Plataforma B2B", "Sustentação"] },
+    { title: "Desenvolvimento de Software", image: "/portfolio/grupo-dbm/suporte.jpg", categories: ["Treinamento"] },
 
-    { title: "Frontend Moderno", image: "/portfolio/hype/app.jpg", categories: ["Mobile / PWA"] },
-    { title: "Frontend Moderno", image: "/portfolio/hype/dashboard.jpg", categories: ["Mobile / PWA", "Plataforma B2B"] },
+    { title: "Hype Agendamentos", image: "/portfolio/hype/app.jpg", categories: ["Mobile / PWA"] },
+    { title: "Plataforma Hype Agendamentos", image: "/portfolio/hype/dashboard.jpg", categories: ["Mobile / PWA", "Plataforma B2B"] },
 
-    { title: "Frontend Moderno", image: "/portfolio/ciapetro/metabase.png", categories: ["Data Science"] },
+    { title: "Dashboard Integrado", image: "/portfolio/ciapetro/metabase.png", categories: ["Data Science"] },
 ]
 
 export default function Portfolio() {
@@ -103,7 +103,9 @@ export default function Portfolio() {
 
                                 <div className="absolute bottom-0 left-0 w-full bg-primary dark:bg-background text-white p-3 z-10">
                                     <h3 className="text-md font-semibold">{title}</h3>
-                                    <p className="text-sm opacity-90">{categories.join(", ")}</p>
+                                    <p className="text-sm opacity-90 whitespace-nowrap overflow-hidden text-ellipsis">
+                                        {categories.join(", ")}
+                                    </p>
                                 </div>
                             </div>
                         </CardContent>
