@@ -81,18 +81,18 @@ export default function Menu() {
                     ))}
 
                     <LanguageSelector language={language} changeLanguage={changeLanguage} />
+                    <ModeToggle />
 
                     <Button className="cursor-pointer" onClick={handleClick}>
                         {t('menu.contact')}
                     </Button>
                 </nav>
-
-                <div className="md:hidden">
+                <div className="flex gap-2 md:hidden">
+                    <ModeToggle />
                     <button onClick={toggleMenu} aria-label="Abrir Menu">
                         {isOpen ? <X size={28} /> : <MenuIcon size={28} />}
                     </button>
                 </div>
-                <ModeToggle />
             </div>
 
             <div
@@ -111,7 +111,6 @@ export default function Menu() {
                         {item.label}
                     </button>
                 ))}
-
                 <LanguageSelector language={language} changeLanguage={changeLanguage} />
 
                 <Button className="cursor-pointer mt-2">
