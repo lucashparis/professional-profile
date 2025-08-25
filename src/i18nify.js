@@ -17,8 +17,8 @@ i18n
     .init({
         resources,
         debug: true,
-        lng: 'en',
-        fallbackLng: 'en',
+        lng: 'pt',
+        fallbackLng: 'pt',
         interpolation: {
             escapeValue: false,
         },

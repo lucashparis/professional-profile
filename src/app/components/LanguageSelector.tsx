@@ -1,4 +1,4 @@
-import { useState, useEffect } from "react";
+import { useState } from "react";
 import Image from "next/image";
 import { ChevronDown, ChevronUp } from "lucide-react";
 
@@ -10,21 +10,10 @@ interface LanguageSelectorProps {
 export default function LanguageSelector({ language, changeLanguage }: LanguageSelectorProps) {
     const [isOpen, setIsOpen] = useState(false);
 
-    useEffect(() => {
-        const handleClickOutside = (event: MouseEvent) => {
-            const target = event.target as HTMLElement;
-            if (!target.closest(".language-dropdown")) {
-                setIsOpen(false);
-            }
-        };
-        document.addEventListener("click", handleClickOutside);
-        return () => document.removeEventListener("click", handleClickOutside);
-    }, []);
-
     return (
-        <div className="relative language-dropdown">
+        <div className="relative">
             <button
-                onClick={() => setIsOpen(prev => !prev)}
+                onClick={() => setIsOpen((prev) => !prev)}
                 className="flex items-center border rounded p-1 w-full justify-between cursor-pointer"
             >
                 <div className="flex items-center">
@@ -36,9 +25,7 @@ export default function LanguageSelector({ language, changeLanguage }: LanguageS
                     />
                     <span className="ml-2">{language.toUpperCase()}</span>
                 </div>
-                <span className="ml-2">
-                    {isOpen ? <ChevronUp /> : <ChevronDown />}</span>
-
+                <span className="ml-2">{isOpen ? <ChevronUp /> : <ChevronDown />}</span>
             </button>
 
             {isOpen && (
