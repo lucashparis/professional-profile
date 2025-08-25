@@ -68,7 +68,15 @@ export default function Feedback() {
 
                 <Card className="w-full max-w-3xl mx-auto flex flex-col items-center gap-6 p-6 border rounded-lg shadow-xl min-h-[400px]">
                     <div className={`flex flex-col items-center w-full mt-4 transition-all duration-500 ease-in-out ${fade ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-2'}`}>
-                        <Image src={currentFeedback.image} width={50} height={50} alt="foto de perfil" className="rounded-full mb-2" />
+                        <div className="relative w-12 h-12 mb-2">
+                            <Image
+                                src={currentFeedback.image}
+                                alt="foto de perfil"
+                                fill
+                                sizes="48px"
+                                className="rounded-full object-cover"
+                            />
+                        </div>
                         <p className="font-semibold">{currentFeedback.professional}</p>
                         <p className="text-sm">{currentFeedback.role} - {currentFeedback.date}</p>
                         <p className="text-lg italic whitespace-pre-line mt-6 text-center">{currentFeedback.comment}</p>
