@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Lucas Paris | Desenvolvedor Fullstack",
     description: "Portfólio profissional de Lucas Paris, desenvolvedor fullstack sênior em Cianorte-PR.",
-    url: "https://professional-profile-nine.vercel.app",
+    url: "https://professional-profile-nine.vercel.app/preview.png",
     siteName: "Lucas Paris",
     images: [
       {
