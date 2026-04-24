@@ -10,15 +10,10 @@ import Feedback from "./sections/Feedback";
 import Footer from "./sections/Footer";
 import Menu from "./sections/Menu";
 import WhatsAppButton from "./components/WhatsAppButton";
-import Head from 'next/head';
 
 export default function Home() {
   return (
     <>
-      <Head>
-        <title>Meu Projeto</title>
-        <meta name="description" content="Descrição breve do meu projeto" />
-      </Head>
       <div className="flex flex-col min-h-screen">
         <Menu />
 
