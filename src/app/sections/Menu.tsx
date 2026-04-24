@@ -105,7 +105,7 @@ export default function Menu() {
                         onClick={() => scrollToSection(item.id, closeMenu)}
                         className={`transition-colors text-left py-2 ${activeSection === item.id
                             ? "text-primary"
-                            : "over:text-primary"
+                            : "hover:text-primary"
                             }`}
                     >
                         {item.label}
