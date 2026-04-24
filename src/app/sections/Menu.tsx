@@ -6,8 +6,7 @@ import { scrollToSection } from "@/utils/scrollToSection";
 import { useTranslation } from "react-i18next";
 import LanguageSelector from "../components/LanguageSelector";
 import { ModeToggle } from "@/components/ModeToggle";
-
-const MENU_HEIGHT = 40;
+import { MENU_HEIGHT } from "@/constants";
 
 export default function Menu() {
     const { t, i18n } = useTranslation();

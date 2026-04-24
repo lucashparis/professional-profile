@@ -1,4 +1,4 @@
-const MENU_HEIGHT = 40;
+import { MENU_HEIGHT } from "@/constants";
 
 export const scrollToSection = (id: string, closeMenu?: () => void) => {
     const el = document.getElementById(id);
