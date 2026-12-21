@@ -45,7 +45,7 @@ export default function FormationSection() {
 
             <div className="order-2 md:order-1 flex justify-center items-center">
                 <Image
-                    src="/formation.png"
+                    src="/formation.webp"
                     width={350}
                     height={350}
                     className="p-4"
