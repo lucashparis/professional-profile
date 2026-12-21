@@ -50,11 +50,11 @@ export default function Portfolio() {
 
     return (
         <section
-            className="max-w-[1280px] mx-auto bg-no-repeat bg-cover bg-center px-4 py-16"
+            className="max-w-[1280px] mx-auto px-4 py-16"
             id="portfolio"
         >
             <div className="flex flex-col items-center gap-4 text-center mb-12">
-                <h2 className="text-2xl font-semibold">{t("portfolio.title")}</h2>
+                <h2 className="text-3xl md:text-[42px] font-bold tracking-[1px]">{t("portfolio.title")}</h2>
                 <div className="w-1/6 h-[3px] bg-primary">
                     <Separator />
                 </div>
@@ -81,7 +81,7 @@ export default function Portfolio() {
                 ))}
             </div>
 
-            <div className={`grid grid-cols-1 md:grid-cols-4 gap-6 transition-opacity duration-300 ${isFading ? "opacity-0" : "opacity-100"}`}>
+            <div className={`grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 transition-opacity duration-300 ${isFading ? "opacity-0" : "opacity-100"}`}>
                 {visibleServices.map(({ title, image, categories }, index) => (
                     <Card
                         key={index}
@@ -93,9 +93,9 @@ export default function Portfolio() {
                                 <Image
                                     src={image}
                                     alt={title}
-                                    width={500}
-                                    height={300}
-                                    className="object-fill transition-transform duration-300 ease-in-out group-hover:scale-105"
+                                    fill
+                                    sizes="(min-width: 1280px) 294px, (min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+                                    className="object-cover object-top transition-transform duration-300 ease-in-out group-hover:scale-105"
                                 />
                                 <div className="absolute bottom-0 left-0 w-full bg-primary dark:bg-background text-white p-3 z-10">
                                     <h3 className="text-md font-semibold">{title}</h3>
@@ -139,6 +139,7 @@ export default function Portfolio() {
                                 src={selectedItem.image}
                                 alt={selectedItem.title}
                                 fill
+                                sizes="(min-width: 896px) 896px, 100vw"
                                 className="object-contain rounded"
                             />
                         </div>

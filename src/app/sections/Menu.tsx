@@ -61,14 +61,18 @@ export default function Menu() {
                 className="max-w-[1280px] px-4 mx-auto flex items-center justify-between"
                 style={{ height: MENU_HEIGHT }}
             >
-                <h1
-                    className="text-3xl font-semibold cursor-pointer"
-                    onClick={() => scrollToSection("home", closeMenu)}
+                <a
+                    href="#home"
+                    className="text-2xl sm:text-3xl font-semibold whitespace-nowrap cursor-pointer"
+                    onClick={(e) => {
+                        e.preventDefault();
+                        scrollToSection("home", closeMenu);
+                    }}
                 >
                     LUCAS PARIS
-                </h1>
+                </a>
 
-                <nav className="hidden md:flex space-x-6 font-semibold items-center">
+                <nav className="hidden lg:flex space-x-6 font-semibold items-center">
                     {menuItems.map((item) => (
                         <button
                             key={item.id}
@@ -89,7 +93,7 @@ export default function Menu() {
                         {t('menu.contact')}
                     </Button>
                 </nav>
-                <div className="flex gap-2 md:hidden">
+                <div className="flex gap-2 lg:hidden">
                     <ModeToggle />
                     <button onClick={toggleMenu} aria-label="Abrir Menu">
                         {isOpen ? <X size={28} /> : <MenuIcon size={28} />}
@@ -98,7 +102,7 @@ export default function Menu() {
             </div>
 
             <div
-                className={`md:hidden bg-background shadow-lg flex flex-col px-4 overflow-hidden transition-all duration-300 ${isOpen ? "max-h-[500px] py-6" : "max-h-0 py-0"
+                className={`lg:hidden bg-background shadow-lg flex flex-col px-4 overflow-hidden transition-all duration-300 ${isOpen ? "max-h-[500px] py-6" : "max-h-0 py-0"
                     }`}
             >
                 {menuItems.map((item) => (

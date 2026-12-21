@@ -15,13 +15,13 @@ export default function FormationSection() {
 
     return (
         <section
-            className="max-w-[1280px] mx-auto bg-no-repeat bg-cover bg-center grid grid-cols-1 md:grid-cols-2 items-center px-4 py-16 gap-8"
+            className="max-w-[1280px] mx-auto grid grid-cols-1 md:grid-cols-2 items-center px-4 py-16 gap-8"
             id="formation"
         >
             <div className="order-1 md:order-2 flex flex-col gap-4">
-                <h3 className="text-3xl font-bold mb-4 text-primary">
+                <h2 className="text-3xl font-bold mb-4 text-primary">
                     {t("formation.title")}
-                </h3>
+                </h2>
 
                 {academicFormation.map((item, index) => (
                     <div key={index}>

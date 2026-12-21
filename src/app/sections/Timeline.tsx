@@ -29,12 +29,12 @@ export default function TimelineSection() {
     return (
         <section id="experience" className="max-w-[1280px] mx-auto px-4 py-20">
             <div className="text-center mb-12">
-                <h2 className="text-2xl font-semibold uppercase">{t("timeline.title")}</h2>
+                <h2 className="text-3xl md:text-[42px] font-bold tracking-[1px] uppercase">{t("timeline.title")}</h2>
                 <p className="mt-2">{t("timeline.subtitle")}</p>
             </div>
 
             <div className="relative">
-                <div className="absolute left-1/2 top-0 bottom-0 w-0.5 bg-slate-300 transform -translate-x-1/2" />
+                <div className="hidden md:block absolute left-1/2 top-0 bottom-0 w-0.5 bg-slate-300 transform -translate-x-1/2" />
 
                 <div className="flex flex-col gap-6 md:gap-0">
                     {visibleExperiences.map((exp, idx) => {

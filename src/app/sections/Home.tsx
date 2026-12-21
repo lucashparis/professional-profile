@@ -11,12 +11,12 @@ export default function HomeSection() {
 
     return (
         <section
-            className="max-w-[1280px] mx-auto bg-no-repeat bg-cover bg-center grid grid-cols-1 md:grid-cols-2 items-center px-4 pb-16 pt-[144px]"
+            className="max-w-[1280px] mx-auto grid grid-cols-1 md:grid-cols-2 items-center px-4 pb-16 pt-[144px]"
             id="home"
         >
             <div className="flex flex-col gap-4">
                 <p className="text-lg font-semibold">{t('home.role')}</p>
-                <h2 className="text-3xl font-bold mb-4 text-primary">{t("home.i'am")}</h2>
+                <h1 className="text-4xl md:text-[42px] leading-tight font-bold mb-4 text-primary">{t("home.i'am")}</h1>
                 <p className="text-lg">
                     {t('home.description')}
                 </p>
