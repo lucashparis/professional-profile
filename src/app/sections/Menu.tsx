@@ -7,12 +7,14 @@ import { useTranslation } from "react-i18next";
 import LanguageSelector from "../components/LanguageSelector";
 import { ModeToggle } from "@/components/ModeToggle";
 import { MENU_HEIGHT } from "@/constants";
+import { selectLanguage } from "@/i18nify";
 
 export default function Menu() {
     const { t, i18n } = useTranslation();
     const [isOpen, setIsOpen] = useState(false);
     const [activeSection, setActiveSection] = useState("home");
-    const [language, setLanguage] = useState(i18n.language || 'pt');
+    // useTranslation re-renders on languageChanged, so read the language from i18n directly.
+    const language = i18n.resolvedLanguage ?? i18n.language ?? "pt";
 
     const toggleMenu = () => setIsOpen((prev) => !prev);
     const closeMenu = () => setIsOpen(false);
@@ -25,10 +27,7 @@ export default function Menu() {
         { label: t('menu.feedback'), id: "feedback" },
     ];
 
-    const changeLanguage = (lang: string) => {
-        i18n.changeLanguage(lang);
-        setLanguage(lang);
-    };
+    const changeLanguage = (lang: string) => selectLanguage(lang);
 
     useEffect(() => {
         const observer = new IntersectionObserver(

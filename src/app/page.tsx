@@ -1,6 +1,7 @@
 'use client';
 
-import '../i18nify';
+import { useEffect } from "react";
+import { restoreLanguage } from '../i18nify';
 import HomeSection from "./sections/Home";
 import FormationSection from "./sections/Formation";
 import ServicesSection from "./sections/Service";
@@ -12,6 +13,11 @@ import Menu from "./sections/Menu";
 import WhatsAppButton from "./components/WhatsAppButton";
 
 export default function Home() {
+  // After hydration, switch to the language chosen on a previous visit.
+  useEffect(() => {
+    restoreLanguage();
+  }, []);
+
   return (
     <>
       <div className="flex flex-col min-h-screen">
