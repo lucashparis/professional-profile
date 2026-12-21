@@ -1,6 +1,10 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  // Inlined in server and client bundles, so both hydrate with the same value.
+  env: {
+    BUILD_YEAR: String(new Date().getFullYear()),
+  },
   // Pin the workspace root: a stray lockfile in a parent folder would otherwise
   // be picked as the root by Turbopack and file tracing.
   turbopack: {
