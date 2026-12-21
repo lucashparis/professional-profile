@@ -55,10 +55,33 @@ export const metadata: Metadata = {
   },
 };
 
+const linkedinProfile = process.env.NEXT_PUBLIC_LINKEDIN_PROFILE;
+
+const personJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: "Lucas Paris",
+  jobTitle: "Desenvolvedor Fullstack",
+  url: SITE_URL,
+  image: `${SITE_URL}/preview.jpg`,
+  address: {
+    "@type": "PostalAddress",
+    addressLocality: "Cianorte",
+    addressRegion: "PR",
+    addressCountry: "BR",
+  },
+  ...(linkedinProfile ? { sameAs: [linkedinProfile] } : {}),
+};
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="pt-BR" suppressHydrationWarning>
       <body className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
+        <script
+          type="application/ld+json"
+          // Escape "<" so the JSON can never close the script tag.
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd).replace(/</g, "\\u003c") }}
+        />
         <ThemeProvider
           attribute="class"
           defaultTheme="system"
