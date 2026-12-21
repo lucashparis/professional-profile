@@ -1,6 +1,11 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  // Don't let `next dev` write managed blocks into AGENTS.md.
+  agentRules: false,
+  experimental: {
+    agentUpgrade: false,
+  },
   // Inlined in server and client bundles, so both hydrate with the same value.
   env: {
     BUILD_YEAR: String(new Date().getFullYear()),
