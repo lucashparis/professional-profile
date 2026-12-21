@@ -7,12 +7,14 @@ import { useTranslation } from "react-i18next";
 import LanguageSelector from "../components/LanguageSelector";
 import { ModeToggle } from "@/components/ModeToggle";
 import { MENU_HEIGHT } from "@/constants";
+import { selectLanguage } from "@/i18nify";
 
 export default function Menu() {
     const { t, i18n } = useTranslation();
     const [isOpen, setIsOpen] = useState(false);
     const [activeSection, setActiveSection] = useState("home");
-    const [language, setLanguage] = useState(i18n.language || 'pt');
+    // useTranslation re-renders on languageChanged, so read the language from i18n directly.
+    const language = i18n.resolvedLanguage ?? i18n.language ?? "pt";
 
     const toggleMenu = () => setIsOpen((prev) => !prev);
     const closeMenu = () => setIsOpen(false);
@@ -25,10 +27,7 @@ export default function Menu() {
         { label: t('menu.feedback'), id: "feedback" },
     ];
 
-    const changeLanguage = (lang: string) => {
-        i18n.changeLanguage(lang);
-        setLanguage(lang);
-    };
+    const changeLanguage = (lang: string) => selectLanguage(lang);
 
     useEffect(() => {
         const observer = new IntersectionObserver(
@@ -95,13 +94,23 @@ export default function Menu() {
                 </nav>
                 <div className="flex gap-2 lg:hidden">
                     <ModeToggle />
-                    <button onClick={toggleMenu} aria-label="Abrir Menu">
-                        {isOpen ? <X size={28} /> : <MenuIcon size={28} />}
+                    <button
+                        type="button"
+                        onClick={toggleMenu}
+                        aria-label={isOpen ? t('menu.closeMenu') : t('menu.openMenu')}
+                        aria-expanded={isOpen}
+                        aria-controls="mobile-menu"
+                        className="cursor-pointer"
+                    >
+                        {isOpen ? <X size={28} aria-hidden="true" /> : <MenuIcon size={28} aria-hidden="true" />}
                     </button>
                 </div>
             </div>
 
             <div
+                id="mobile-menu"
+                // Collapsed with max-height only: keep its links out of the tab order while closed.
+                inert={!isOpen}
                 className={`lg:hidden bg-background shadow-lg flex flex-col px-4 overflow-hidden transition-all duration-300 ${isOpen ? "max-h-[500px] py-6" : "max-h-0 py-0"
                     }`}
             >

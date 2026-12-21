@@ -6,7 +6,11 @@
         "portfolio": "Portfólio",
         "feedback": "Feedback",
         "contact": "Contato",
-        "language": "EN"
+        "language": "EN",
+        "openMenu": "Abrir menu",
+        "closeMenu": "Fechar menu",
+        "toggleTheme": "Alternar tema claro/escuro",
+        "whatsapp": "Conversar no WhatsApp"
     },
     "home": {
         "role": "Líder de Tecnologia",

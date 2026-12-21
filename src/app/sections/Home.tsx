@@ -28,11 +28,11 @@ export default function HomeSection() {
                     <Button className="cursor-pointer" onClick={handleClick}>
                         {t('home.buttonContact')}
                     </Button>
-                    <a href="/lucas-paris.pdf" download>
-                        <Button className="cursor-pointer" variant="outline">
-                            {t('home.CVButton')} <Download />
-                        </Button>
-                    </a>
+                    <Button asChild className="cursor-pointer" variant="outline">
+                        <a href="/lucas-paris.pdf" download>
+                            {t('home.CVButton')} <Download aria-hidden="true" />
+                        </a>
+                    </Button>
                 </div>
             </div>
 
