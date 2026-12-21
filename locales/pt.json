@@ -277,35 +277,35 @@
         "items": [
             {
                 "title": "Agenda Online",
-                "image": "/portfolio/reufy/agenda.png",
+                "image": "/portfolio/reufy/agenda.webp",
                 "categories": [
                     "Plataforma B2B"
                 ]
             },
             {
                 "title": "Sistema Financeiro",
-                "image": "/portfolio/reufy/financeiro.png",
+                "image": "/portfolio/reufy/financeiro.webp",
                 "categories": [
                     "Plataforma B2B"
                 ]
             },
             {
                 "title": "Prontuário Eletrônico",
-                "image": "/portfolio/reufy/prontuario.png",
+                "image": "/portfolio/reufy/prontuario.webp",
                 "categories": [
                     "Plataforma B2B"
                 ]
             },
             {
                 "title": "Pagamento Integrado",
-                "image": "/portfolio/reufy/reufy-pay.jpg",
+                "image": "/portfolio/reufy/reufy-pay-integrado.webp",
                 "categories": [
                     "Integração"
                 ]
             },
             {
                 "title": "Agendamento de Consultas Online",
-                "image": "/portfolio/reufy/landing-page.png",
+                "image": "/portfolio/reufy/landing-page.webp",
                 "categories": [
                     "Plataforma B2C",
                     "Site"
@@ -313,21 +313,21 @@
             },
             {
                 "title": "Perfil Público para Profissionais",
-                "image": "/portfolio/reufy/perfil-publico.png",
+                "image": "/portfolio/reufy/perfil-publico.webp",
                 "categories": [
                     "Plataforma B2C"
                 ]
             },
             {
                 "title": "Landing Page para Agendamentos",
-                "image": "/portfolio/reufy/professional.png",
+                "image": "/portfolio/reufy/professional.webp",
                 "categories": [
                     "Plataforma B2C"
                 ]
             },
             {
                 "title": "Perfil Público para Clínicas",
-                "image": "/portfolio/reufy/perfil-publico-clinica.png",
+                "image": "/portfolio/reufy/perfil-publico-clinica.webp",
                 "categories": [
                     "Plataforma B2C"
                 ]
@@ -341,7 +341,7 @@
             },
             {
                 "title": "Aplicativo Uauh Cartões",
-                "image": "/portfolio/uauh-cartoes/app.png",
+                "image": "/portfolio/uauh-cartoes/app.webp",
                 "categories": [
                     "Mobile / PWA",
                     "Sustentação"
@@ -349,7 +349,7 @@
             },
             {
                 "title": "Uauh Cartões Benefícios",
-                "image": "/portfolio/uauh-cartoes/plataforma.jpg",
+                "image": "/portfolio/uauh-cartoes/plataforma.webp",
                 "categories": [
                     "Site",
                     "Sustentação"
@@ -357,7 +357,7 @@
             },
             {
                 "title": "Lista de Produtos",
-                "image": "/portfolio/grupo-dbm/app.jpg",
+                "image": "/portfolio/grupo-dbm/app.webp",
                 "categories": [
                     "Mobile / PWA",
                     "Plataforma B2B",
@@ -366,7 +366,7 @@
             },
             {
                 "title": "Catálogo de Vestuário",
-                "image": "/portfolio/grupo-dbm/colecao.png",
+                "image": "/portfolio/grupo-dbm/colecao.webp",
                 "categories": [
                     "Mobile / PWA",
                     "Plataforma B2B",
@@ -375,7 +375,7 @@
             },
             {
                 "title": "Grade de Pedidos",
-                "image": "/portfolio/grupo-dbm/mforce-grade.png",
+                "image": "/portfolio/grupo-dbm/mforce-grade.webp",
                 "categories": [
                     "Mobile / PWA",
                     "Plataforma B2B",
@@ -384,7 +384,7 @@
             },
             {
                 "title": "Mapa de Calor",
-                "image": "/portfolio/grupo-dbm/mapa-calor.png",
+                "image": "/portfolio/grupo-dbm/mapa-calor.webp",
                 "categories": [
                     "Mobile / PWA",
                     "Plataforma B2B",
@@ -393,21 +393,21 @@
             },
             {
                 "title": "Desenvolvimento de Software",
-                "image": "/portfolio/grupo-dbm/suporte.jpg",
+                "image": "/portfolio/grupo-dbm/suporte.webp",
                 "categories": [
                     "Treinamento"
                 ]
             },
             {
                 "title": "Hype Agendamentos",
-                "image": "/portfolio/hype/app.jpg",
+                "image": "/portfolio/hype/app.webp",
                 "categories": [
                     "Mobile / PWA"
                 ]
             },
             {
                 "title": "Plataforma Hype Agendamentos",
-                "image": "/portfolio/hype/dashboard.jpg",
+                "image": "/portfolio/hype/dashboard.webp",
                 "categories": [
                     "Mobile / PWA",
                     "Plataforma B2B"
@@ -415,7 +415,7 @@
             },
             {
                 "title": "Dashboard Integrado",
-                "image": "/portfolio/ciapetro/metabase.png",
+                "image": "/portfolio/ciapetro/metabase.webp",
                 "categories": [
                     "Data Science"
                 ]
