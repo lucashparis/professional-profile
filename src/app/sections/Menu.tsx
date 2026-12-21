@@ -57,7 +57,10 @@ export default function Menu() {
 
     return (
         <header className="fixed top-0 left-0 w-full z-50 bg-background shadow">
-            <div className="max-w-[1280px] h-[80px] px-4 mx-auto flex items-center justify-between">
+            <div
+                className="max-w-[1280px] px-4 mx-auto flex items-center justify-between"
+                style={{ height: MENU_HEIGHT }}
+            >
                 <h1
                     className="text-3xl font-semibold cursor-pointer"
                     onClick={() => scrollToSection("home", closeMenu)}
