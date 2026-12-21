@@ -43,7 +43,7 @@ export default function HomeSection() {
                     height={350}
                     alt="Lucas Paris"
                     className="p-4"
-                    priority
+                    preload
                     style={{ borderRadius: '13rem' }}
                 />
             </div>

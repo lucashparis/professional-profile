@@ -1,4 +1,4 @@
-import { useState, useMemo, useEffect } from "react";
+import { useState, useMemo } from "react";
 import Image from "next/image";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
@@ -8,15 +8,12 @@ import { X } from "lucide-react";
 import { useTranslation } from "react-i18next";
 
 export default function Portfolio() {
-    const { t, i18n } = useTranslation();
+    const { t } = useTranslation();
     const [selectedImage, setSelectedImage] = useState<string | null>(null);
-    const [selectedCategory, setSelectedCategory] = useState(t("portfolio.categories.all"));
+    // null means "all categories"; a label is only valid in the language it was picked in.
+    const [selectedCategory, setSelectedCategory] = useState<string | null>(null);
     const [isFading, setIsFading] = useState(false);
     const [showAll, setShowAll] = useState(false);
-
-    useEffect(() => {
-        setSelectedCategory(t("portfolio.categories.all"));
-    }, [i18n.language, t]);
 
     const services = t("portfolio.items", { returnObjects: true }) as Array<{
         title: string;
@@ -24,21 +21,25 @@ export default function Portfolio() {
         categories: string[];
     }>;
 
-    const categories = useMemo(() => {
-        const all = services.flatMap(item => item.categories);
-        return [t("portfolio.categories.all"), ...Array.from(new Set(all))];
-    }, [services, t]);
+    const categories = useMemo(
+        () => Array.from(new Set(services.flatMap(item => item.categories))),
+        [services]
+    );
+
+    // After a language switch the previous label no longer exists: fall back to "all".
+    const activeCategory =
+        selectedCategory && categories.includes(selectedCategory) ? selectedCategory : null;
 
     const filteredServices = useMemo(() => {
-        if (selectedCategory === t("portfolio.categories.all")) return services;
-        return services.filter(service => service.categories.includes(selectedCategory));
-    }, [selectedCategory, services, t]);
+        if (!activeCategory) return services;
+        return services.filter(service => service.categories.includes(activeCategory));
+    }, [activeCategory, services]);
 
     const visibleServices = useMemo(() => {
         return showAll ? filteredServices : filteredServices.slice(0, 8);
     }, [filteredServices, showAll]);
 
-    const handleCategoryChange = (category: string) => {
+    const handleCategoryChange = (category: string | null) => {
         setIsFading(true);
         setTimeout(() => {
             setSelectedCategory(category);
@@ -61,10 +62,17 @@ export default function Portfolio() {
             </div>
 
             <div className="flex flex-wrap justify-center gap-3 mb-10">
+                <Button
+                    variant={activeCategory === null ? "default" : "outline"}
+                    onClick={() => handleCategoryChange(null)}
+                    className="capitalize cursor-pointer"
+                >
+                    {t("portfolio.categories.all")}
+                </Button>
                 {categories.map(category => (
                     <Button
                         key={category}
-                        variant={selectedCategory === category ? "default" : "outline"}
+                        variant={activeCategory === category ? "default" : "outline"}
                         onClick={() => handleCategoryChange(category)}
                         className="capitalize cursor-pointer"
                     >
