@@ -11,7 +11,7 @@ export default function HomeSection() {
 
     return (
         <section
-            className="max-w-[1280px] mx-auto bg-no-repeat bg-cover bg-center grid grid-cols-1 md:grid-cols-2 items-center px-4 pb-16 pt-[144px]"
+            className="max-w-[1280px] mx-auto grid grid-cols-1 md:grid-cols-2 items-center px-4 pb-16 pt-[144px]"
             id="home"
         >
             <div className="flex flex-col gap-4">

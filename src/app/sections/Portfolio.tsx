@@ -50,7 +50,7 @@ export default function Portfolio() {
 
     return (
         <section
-            className="max-w-[1280px] mx-auto bg-no-repeat bg-cover bg-center px-4 py-16"
+            className="max-w-[1280px] mx-auto px-4 py-16"
             id="portfolio"
         >
             <div className="flex flex-col items-center gap-4 text-center mb-12">
