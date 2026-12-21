@@ -34,7 +34,7 @@ export default function TimelineSection() {
             </div>
 
             <div className="relative">
-                <div className="absolute left-1/2 top-0 bottom-0 w-0.5 bg-slate-300 transform -translate-x-1/2" />
+                <div className="hidden md:block absolute left-1/2 top-0 bottom-0 w-0.5 bg-slate-300 transform -translate-x-1/2" />
 
                 <div className="flex flex-col gap-6 md:gap-0">
                     {visibleExperiences.map((exp, idx) => {
