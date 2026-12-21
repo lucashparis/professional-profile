@@ -14,7 +14,6 @@ export default function TimelineSection() {
         title: string;
         company: string;
         description: string[];
-        side: "left" | "right";
     }[];
 
     const visibleExperiences = showAllExperiences ? experiences : experiences.slice(0, 4);
@@ -40,20 +39,22 @@ export default function TimelineSection() {
                     {visibleExperiences.map((exp, idx) => {
                         const isExpanded = expandedIndexes[idx];
                         const descriptionToShow = isExpanded ? exp.description : exp.description.slice(0, 3);
+                        // Zig-zag on wide screens: the first card sits on the right.
+                        const isLeft = idx % 2 === 1;
 
                         return (
                             <div
                                 key={idx}
-                                className={`relative md:w-1/2 ${exp.side === "left" ? "md:self-start" : "md:self-end"}`}
+                                className={`relative md:w-1/2 ${isLeft ? "md:self-start" : "md:self-end"}`}
                             >
                                 <div
-                                    className={`hidden md:block absolute top-1/2 -translate-y-1/2 z-30 p-1 rounded-full border border-slate-300 ${exp.side === "left" ? "right-0 translate-x-1/2" : "left-0 -translate-x-1/2"
+                                    className={`hidden md:block absolute top-1/2 -translate-y-1/2 z-30 p-1 rounded-full border border-slate-300 ${isLeft ? "right-0 translate-x-1/2" : "left-0 -translate-x-1/2"
                                         }`}
                                 >
                                     <Circle className="w-4 h-4 text-primary" />
                                 </div>
 
-                                <Card className={`shadow-md border border-slate-200 rounded-lg p-6 relative z-20 gap-2 ${exp.side === "left" ? "md:mr-6" : "md:ml-6"}`}>
+                                <Card className={`shadow-md border border-slate-200 rounded-lg p-6 relative z-20 gap-2 ${isLeft ? "md:mr-6" : "md:ml-6"}`}>
                                     <h3 className="text-lg font-semibold">{exp.title}</h3>
                                     <p className="text-sm mb-2">{exp.company}</p>
 
@@ -76,7 +77,7 @@ export default function TimelineSection() {
                                     )}
                                 </Card>
 
-                                <div className={`mt-2 text-primary text-sm font-semibold ${exp.side === "left" ? "text-left" : "text-right"}`}>
+                                <div className={`mt-2 text-primary text-sm font-semibold ${isLeft ? "text-left" : "text-right"}`}>
                                     {exp.date}
                                 </div>
                             </div>

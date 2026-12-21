@@ -108,8 +108,7 @@
                     "Continuous updates of the technologies used, ensuring compatibility, security, and stability of applications.",
                     "Implementation of a dynamic onboarding process, raising the registration completion rate for new users by 55%.",
                     "Integration with payment hubs (Asaas, Reufy Pay), automating financial workflows."
-                ],
-                "side": "right"
+                ]
             },
             {
                 "date": "2022 - 2023",
@@ -122,8 +121,7 @@
                     "Responsible for maintenance and evolution of the group’s applications, including the Uauh Cards App and Uauh Representatives App developed with React Native, as well as the company’s institutional website.",
                     "Integration of new payment methods, resolution of critical issues, and process optimization, resulting in a 25% improvement in user experience and a 15% increase in conversion rate.",
                     "Work methodology based on Scrum, with strong participation in planning, review, and retrospective meetings."
-                ],
-                "side": "left"
+                ]
             },
             {
                 "date": "2019 - 2022",
@@ -135,8 +133,7 @@
                     "Active participation in deployments, technical visits, and training sessions, contributing to a 50% reduction in the average activation time of new clients.",
                     "Versioning and periodic application updates, raising user satisfaction from 42% to 80%, based on internal metrics.",
                     "System layouts and interfaces to streamline new client creation workflows, optimizing user experience in both mobile and web environments."
-                ],
-                "side": "right"
+                ]
             }
         ]
     },
