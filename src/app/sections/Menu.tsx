@@ -112,7 +112,13 @@ export default function Menu() {
                 ))}
                 <LanguageSelector language={language} changeLanguage={changeLanguage} />
 
-                <Button className="cursor-pointer mt-2">
+                <Button
+                    className="cursor-pointer mt-2"
+                    onClick={() => {
+                        handleClick();
+                        closeMenu();
+                    }}
+                >
                     {t('menu.contact')}
                 </Button>
             </div>
