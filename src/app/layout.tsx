@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     siteName: "Lucas Paris",
     images: [
       {
-        url: "/preview.png",
+        url: "/preview.jpg",
         width: 1200,
         height: 630,
         alt: "Lucas Paris - Desenvolvedor Fullstack",
