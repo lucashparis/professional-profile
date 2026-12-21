@@ -94,13 +94,23 @@ export default function Menu() {
                 </nav>
                 <div className="flex gap-2 lg:hidden">
                     <ModeToggle />
-                    <button onClick={toggleMenu} aria-label="Abrir Menu">
-                        {isOpen ? <X size={28} /> : <MenuIcon size={28} />}
+                    <button
+                        type="button"
+                        onClick={toggleMenu}
+                        aria-label={isOpen ? t('menu.closeMenu') : t('menu.openMenu')}
+                        aria-expanded={isOpen}
+                        aria-controls="mobile-menu"
+                        className="cursor-pointer"
+                    >
+                        {isOpen ? <X size={28} aria-hidden="true" /> : <MenuIcon size={28} aria-hidden="true" />}
                     </button>
                 </div>
             </div>
 
             <div
+                id="mobile-menu"
+                // Collapsed with max-height only: keep its links out of the tab order while closed.
+                inert={!isOpen}
                 className={`lg:hidden bg-background shadow-lg flex flex-col px-4 overflow-hidden transition-all duration-300 ${isOpen ? "max-h-[500px] py-6" : "max-h-0 py-0"
                     }`}
             >
