@@ -61,12 +61,16 @@ export default function Menu() {
                 className="max-w-[1280px] px-4 mx-auto flex items-center justify-between"
                 style={{ height: MENU_HEIGHT }}
             >
-                <h1
+                <a
+                    href="#home"
                     className="text-2xl sm:text-3xl font-semibold whitespace-nowrap cursor-pointer"
-                    onClick={() => scrollToSection("home", closeMenu)}
+                    onClick={(e) => {
+                        e.preventDefault();
+                        scrollToSection("home", closeMenu);
+                    }}
                 >
                     LUCAS PARIS
-                </h1>
+                </a>
 
                 <nav className="hidden lg:flex space-x-6 font-semibold items-center">
                     {menuItems.map((item) => (

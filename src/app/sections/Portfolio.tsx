@@ -54,7 +54,7 @@ export default function Portfolio() {
             id="portfolio"
         >
             <div className="flex flex-col items-center gap-4 text-center mb-12">
-                <h2 className="text-2xl font-semibold">{t("portfolio.title")}</h2>
+                <h2 className="text-3xl md:text-[42px] font-bold tracking-[1px]">{t("portfolio.title")}</h2>
                 <div className="w-1/6 h-[3px] bg-primary">
                     <Separator />
                 </div>

@@ -29,7 +29,7 @@ export default function TimelineSection() {
     return (
         <section id="experience" className="max-w-[1280px] mx-auto px-4 py-20">
             <div className="text-center mb-12">
-                <h2 className="text-2xl font-semibold uppercase">{t("timeline.title")}</h2>
+                <h2 className="text-3xl md:text-[42px] font-bold tracking-[1px] uppercase">{t("timeline.title")}</h2>
                 <p className="mt-2">{t("timeline.subtitle")}</p>
             </div>
 

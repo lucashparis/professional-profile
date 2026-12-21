@@ -19,9 +19,9 @@ export default function FormationSection() {
             id="formation"
         >
             <div className="order-1 md:order-2 flex flex-col gap-4">
-                <h3 className="text-3xl font-bold mb-4 text-primary">
+                <h2 className="text-3xl font-bold mb-4 text-primary">
                     {t("formation.title")}
-                </h3>
+                </h2>
 
                 {academicFormation.map((item, index) => (
                     <div key={index}>
