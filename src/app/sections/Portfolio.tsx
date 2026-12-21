@@ -3,13 +3,13 @@ import Image from "next/image";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Separator } from "@/components/ui/separator";
-import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
+import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
 import { X } from "lucide-react";
 import { useTranslation } from "react-i18next";
 
 export default function Portfolio() {
     const { t } = useTranslation();
-    const [selectedImage, setSelectedImage] = useState<string | null>(null);
+    const [selectedItem, setSelectedItem] = useState<{ image: string; title: string } | null>(null);
     // null means "all categories"; a label is only valid in the language it was picked in.
     const [selectedCategory, setSelectedCategory] = useState<string | null>(null);
     const [isFading, setIsFading] = useState(false);
@@ -86,7 +86,7 @@ export default function Portfolio() {
                     <Card
                         key={index}
                         className="overflow-hidden cursor-pointer group p-0 shadow-xl/30"
-                        onClick={() => setSelectedImage(image)}
+                        onClick={() => setSelectedItem({ image, title })}
                     >
                         <CardContent className="relative h-[240px] p-0">
                             <div className="relative w-full h-full overflow-hidden">
@@ -121,21 +121,23 @@ export default function Portfolio() {
                 </div>
             )}
 
-            <Dialog open={!!selectedImage} onOpenChange={() => setSelectedImage(null)}>
+            <Dialog open={!!selectedItem} onOpenChange={() => setSelectedItem(null)}>
                 <DialogContent className="p-0 sm:max-w-4xl" showCloseButton={false}>
                     <DialogTitle className="sr-only">{t("portfolio.dialogTitle")}</DialogTitle>
+                    <DialogDescription className="sr-only">{selectedItem?.title}</DialogDescription>
                     <button
-                        onClick={() => setSelectedImage(null)}
+                        onClick={() => setSelectedItem(null)}
+                        aria-label={t("portfolio.close")}
                         className="cursor-pointer absolute top-3 right-3 z-50 bg-black/60 hover:bg-black/80 text-white p-2 rounded-full"
                     >
-                        <X className="w-5 h-5" />
+                        <X className="w-5 h-5" aria-hidden="true" />
                     </button>
 
-                    {selectedImage && (
+                    {selectedItem && (
                         <div className="relative w-full h-[70vh] sm:h-[80vh]">
                             <Image
-                                src={selectedImage}
-                                alt={t("portfolio.imagePreview")}
+                                src={selectedItem.image}
+                                alt={selectedItem.title}
                                 fill
                                 className="object-contain rounded"
                             />
