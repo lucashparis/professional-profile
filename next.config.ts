@@ -11,6 +11,10 @@ const nextConfig: NextConfig = {
     root: process.cwd(),
   },
   outputFileTracingRoot: process.cwd(),
+  images: {
+    // AVIF first for browsers that accept it; WebP as the fallback.
+    formats: ["image/avif", "image/webp"],
+  },
 };
 
 export default nextConfig;
