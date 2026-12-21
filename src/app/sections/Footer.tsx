@@ -5,7 +5,8 @@ export default function Footer() {
 
     return (
         <footer className="bg-background border-t py-6 text-center text-sm sm:text-base">
-            © {new Date().getFullYear()} Lucas Paris. {t('footer.rightsReserved')}
+            {/* The page is prerendered at build time: the year can differ on the client. */}
+            © <span suppressHydrationWarning>{new Date().getFullYear()}</span> Lucas Paris. {t('footer.rightsReserved')}
         </footer>
     );
 }
