@@ -38,7 +38,7 @@ export default function HomeSection() {
 
             <div className="flex justify-center items-center">
                 <Image
-                    src="/banner.png"
+                    src="/banner.webp"
                     width={350}
                     height={350}
                     alt="Lucas Paris"
