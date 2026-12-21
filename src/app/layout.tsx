@@ -2,12 +2,13 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { ThemeProvider } from "@/components/theme-provider";
+import { SITE_URL } from "@/constants";
 
 const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
 const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://professional-profile-nine.vercel.app/"),
+  metadataBase: new URL(SITE_URL),
   title: {
     default: "Lucas Paris | Desenvolvedor Fullstack",
     template: "%s | Lucas Paris",
@@ -27,10 +28,13 @@ export const metadata: Metadata = {
     "Cianorte",
   ],
   authors: [{ name: "Lucas Paris" }],
+  alternates: {
+    canonical: "/",
+  },
   openGraph: {
     title: "Lucas Paris | Desenvolvedor Fullstack",
     description: "Portfólio profissional de Lucas Paris, desenvolvedor fullstack sênior em Cianorte-PR.",
-    url: "https://professional-profile-nine.vercel.app/preview.png",
+    url: "/",
     siteName: "Lucas Paris",
     images: [
       {
@@ -42,6 +46,12 @@ export const metadata: Metadata = {
     ],
     locale: "pt_BR",
     type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Lucas Paris | Desenvolvedor Fullstack",
+    description: "Portfólio profissional de Lucas Paris, desenvolvedor fullstack sênior em Cianorte-PR.",
+    images: ["/preview.jpg"],
   },
 };
 
