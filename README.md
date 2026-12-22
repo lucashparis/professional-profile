@@ -56,7 +56,7 @@ npm run test:e2e    # Playwright smoke test (run npm run build first)
 
 The smoke test opens both languages at 360, 768 and 1366 px and fails on horizontal overflow, console errors or broken images.
 
-Lighthouse CI (`lighthouserc.json`, run with `npx @lhci/cli autorun` after a build) fails when the median of three runs misses these limits:
+GitHub Actions ([`ci.yml`](.github/workflows/ci.yml)) runs all of these on every push and pull request, then Lighthouse CI ([`lighthouserc.json`](lighthouserc.json)), which fails when the median of three runs misses these limits:
 
 | Metric | Limit |
 |---|---|
