@@ -1,6 +1,6 @@
 import "server-only";
 import type { Metadata } from "next";
-import { SITE_URL } from "@/constants";
+import { LINKEDIN_URL, SITE_URL } from "@/constants";
 import { getDictionary } from "./dictionaries";
 import { LOCALES, LOCALE_PATH, OG_LOCALE, languageAlternates, localeUrl, type Locale } from "./locales";
 
@@ -49,8 +49,6 @@ export function buildMetadata(lang: Locale): Metadata {
   };
 }
 
-const linkedinProfile = process.env.NEXT_PUBLIC_LINKEDIN_PROFILE;
-
 /** schema.org Person, with the job title in the page's language. */
 export function buildPersonJsonLd(lang: Locale) {
   const { meta } = getDictionary(lang);
@@ -68,6 +66,6 @@ export function buildPersonJsonLd(lang: Locale) {
       addressRegion: "PR",
       addressCountry: "BR",
     },
-    ...(linkedinProfile ? { sameAs: [linkedinProfile] } : {}),
+    sameAs: [LINKEDIN_URL],
   };
 }
