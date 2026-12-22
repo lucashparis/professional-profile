@@ -23,7 +23,6 @@ interface PortfolioGalleryProps {
 
 export default function PortfolioGallery({ items, labels }: PortfolioGalleryProps) {
     const [selectedItem, setSelectedItem] = useState<{ image: string; title: string } | null>(null);
-    // null means "all categories".
     const [activeCategory, setActiveCategory] = useState<string | null>(null);
     const [isFading, setIsFading] = useState(false);
     const [showAll, setShowAll] = useState(false);

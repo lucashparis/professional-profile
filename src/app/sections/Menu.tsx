@@ -107,7 +107,6 @@ export default function Menu({ lang, dict }: MenuProps) {
 
             <div
                 id="mobile-menu"
-                // Collapsed with max-height only: keep its links out of the tab order while closed.
                 inert={!isOpen}
                 className={`lg:hidden bg-background shadow-lg flex flex-col px-4 overflow-hidden transition-all duration-300 ${isOpen ? "max-h-[500px] py-6" : "max-h-0 py-0"
                     }`}

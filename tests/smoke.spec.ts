@@ -20,7 +20,7 @@ function collectConsoleErrors(page: Page) {
   return errors;
 }
 
-/** Scroll through the page so lazy images start loading. "instant" overrides the CSS smooth scroll. */
+// "instant": with the CSS smooth scroll, each scrollTo would interrupt the previous one.
 async function scrollThrough(page: Page) {
   await page.evaluate(async () => {
     const step = window.innerHeight / 2;
@@ -32,7 +32,6 @@ async function scrollThrough(page: Page) {
   });
 }
 
-/** Rendered images that failed or have not finished loading. Hidden and inert menus are skipped. */
 const brokenImages = (page: Page) =>
   page.evaluate(() =>
     [...document.images]
@@ -72,11 +71,9 @@ test("language selector switches pages and remembers the choice", async ({ page 
   await expect(page).toHaveURL(/\/en$/);
   await expect(page.locator("html")).toHaveAttribute("lang", "en");
 
-  // English was saved: opening the root goes back to /en.
   await page.goto("/");
   await expect(page).toHaveURL(/\/en$/);
 
-  // Picking Portuguese saves it too, so the root stays in Portuguese.
   await nav.locator("button[aria-expanded]").click();
   await nav.locator('a[hreflang="pt-BR"]').click();
   await expect(page.locator("html")).toHaveAttribute("lang", "pt-BR");

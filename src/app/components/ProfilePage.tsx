@@ -10,7 +10,6 @@ import Footer from "../sections/Footer";
 import Menu from "../sections/Menu";
 import WhatsAppButton from "./WhatsAppButton";
 
-/** The whole profile in one language, rendered on the server. */
 export default function ProfilePage({ lang }: { lang: Locale }) {
     const dict = getDictionary(lang);
 
