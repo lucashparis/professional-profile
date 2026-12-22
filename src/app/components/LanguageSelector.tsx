@@ -8,7 +8,6 @@ import { saveLanguage } from "@/i18n/preference";
 
 interface LanguageSelectorProps {
     lang: Locale;
-    /** Section in view, kept across the switch as a hash. */
     section: string;
 }
 
@@ -67,7 +66,6 @@ export default function LanguageSelector({ lang, section }: LanguageSelectorProp
                 >
                     {LANGUAGES.map(({ code, flag }) => (
                         <li key={code}>
-                            {/* A plain link: each language has its own root layout, so the switch is a full page load anyway. */}
                             <a
                                 href={hrefFor(code, section)}
                                 hrefLang={HTML_LANG[code]}
@@ -75,7 +73,6 @@ export default function LanguageSelector({ lang, section }: LanguageSelectorProp
                                 aria-current={code === lang ? "true" : undefined}
                                 className="flex items-center w-full px-2 py-1 hover:bg-accent hover:text-accent-foreground cursor-pointer"
                                 onClick={(e) => {
-                                    // Save before the page unloads, so "/" doesn't send the visitor back to /en.
                                     saveLanguage(code);
                                     if (code === lang) {
                                         e.preventDefault();

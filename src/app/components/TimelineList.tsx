@@ -35,7 +35,6 @@ export default function TimelineList({ experiences, labels }: TimelineListProps)
                     {visibleExperiences.map((exp, idx) => {
                         const isExpanded = expandedIndexes[idx];
                         const descriptionToShow = isExpanded ? exp.description : exp.description.slice(0, 3);
-                        // Zig-zag on wide screens: the first card sits on the right.
                         const isLeft = idx % 2 === 1;
 
                         return (

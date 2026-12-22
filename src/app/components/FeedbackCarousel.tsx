@@ -44,7 +44,6 @@ export default function FeedbackCarousel({ reviews, labels }: FeedbackCarouselPr
 
     const onTick = useEffectEvent(() => go(1));
 
-    // Restart the countdown after every slide change, so a manual step gets a full interval.
     useEffect(() => {
         if (!autoplay) return;
         const id = setInterval(onTick, AUTOPLAY_MS);
@@ -68,7 +67,6 @@ export default function FeedbackCarousel({ reviews, labels }: FeedbackCarouselPr
             }}
         >
             <div
-                // Announce slide changes only when they are not automatic.
                 aria-live={autoplay ? "off" : "polite"}
                 className={`flex flex-col items-center w-full mt-4 transition-all duration-500 ease-in-out motion-reduce:transition-none ${fade ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-2'}`}
             >

@@ -21,7 +21,6 @@ import {
 import { Separator } from "@/components/ui/separator";
 import type { Dictionary } from "@/i18n/dictionaries";
 
-/** Icon of each service, in the order of `services.items`. */
 const ICONS: LucideIcon[] = [MonitorSmartphone, Server, Smartphone, Users, Database, ChartBar];
 
 export default function ServicesSection({ dict }: { dict: Dictionary["services"] }) {

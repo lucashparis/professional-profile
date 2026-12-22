@@ -1,12 +1,8 @@
 import { ImageResponse } from "next/og";
 
-/** sRGB value of the theme's --primary, oklch(0.63 0.19 24.4). Satori does not parse oklch. */
+// Brand red oklch(0.63 0.19 24.4) in hex: Satori (ImageResponse) does not parse oklch.
 export const BRAND_COLOR = "#e54c4c";
 
-/**
- * "LP" monogram on the brand color, as a PNG.
- * The letters stay inside the central 80%, so the square also works as a maskable icon.
- */
 export function renderMonogram(size: number, { rounded = false } = {}) {
     return new ImageResponse(
         (

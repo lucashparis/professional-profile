@@ -6,7 +6,6 @@ import { LOCALES, LOCALE_PATH, OG_LOCALE, languageAlternates, localeUrl, type Lo
 
 const SHARE_IMAGE = "/preview.jpg";
 
-/** Head tags of one language version: title, description, canonical, hreflang, Open Graph and Twitter. */
 export function buildMetadata(lang: Locale): Metadata {
   const { meta } = getDictionary(lang);
 
@@ -49,7 +48,6 @@ export function buildMetadata(lang: Locale): Metadata {
   };
 }
 
-/** schema.org Person, with the job title in the page's language. */
 export function buildPersonJsonLd(lang: Locale) {
   const { meta } = getDictionary(lang);
 

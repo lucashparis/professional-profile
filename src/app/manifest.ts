@@ -9,7 +9,6 @@ export default function manifest(): MetadataRoute.Manifest {
     lang: "pt-BR",
     start_url: "/",
     display: "standalone",
-    // Light theme background (--background) and the brand color.
     background_color: "#f4f4f5",
     theme_color: BRAND_COLOR,
     icons: [

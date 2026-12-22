@@ -9,7 +9,6 @@ export const metadata: Metadata = {
   title: "Página não encontrada | Lucas Paris",
 };
 
-/** 404 for any URL outside "/" and "/en". It bypasses the root layouts, so it renders a full document. */
 export default function GlobalNotFound() {
   return (
     <html lang="pt-BR" suppressHydrationWarning>
