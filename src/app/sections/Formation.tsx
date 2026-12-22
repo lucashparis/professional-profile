@@ -1,18 +1,8 @@
-import { scrollToSection } from "@/utils/scrollToSection";
 import { Button } from "@/components/ui/button";
 import Image from "next/image";
-import { useTranslation } from "react-i18next";
+import type { Dictionary } from "@/i18n/dictionaries";
 
-interface FormationItem {
-    title: string;
-    emphasis: string;
-    institution: string;
-}
-
-export default function FormationSection() {
-    const { t } = useTranslation();
-    const academicFormation = t("formation.items", { returnObjects: true }) as FormationItem[];
-
+export default function FormationSection({ dict }: { dict: Dictionary["formation"] }) {
     return (
         <section
             className="max-w-[1280px] mx-auto grid grid-cols-1 md:grid-cols-2 items-center px-4 py-16 gap-8"
@@ -20,10 +10,10 @@ export default function FormationSection() {
         >
             <div className="order-1 md:order-2 flex flex-col gap-4">
                 <h2 className="text-3xl font-bold mb-4 text-primary">
-                    {t("formation.title")}
+                    {dict.title}
                 </h2>
 
-                {academicFormation.map((item, index) => (
+                {dict.items.map((item, index) => (
                     <div key={index}>
                         <p className="text-lg font-semibold">
                             {item.title}{" "}
@@ -34,11 +24,8 @@ export default function FormationSection() {
                 ))}
 
                 <div>
-                    <Button
-                        className="cursor-pointer"
-                        onClick={() => scrollToSection("portfolio")}
-                    >
-                        {t("formation.portfolioButton")}
+                    <Button asChild className="cursor-pointer">
+                        <a href="#portfolio">{dict.portfolioButton}</a>
                     </Button>
                 </div>
             </div>

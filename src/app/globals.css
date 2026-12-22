@@ -77,6 +77,15 @@
 }
 
 @layer base {
+  html {
+    /* Land "#section" links below the fixed header (MENU_HEIGHT in src/constants.ts). */
+    scroll-padding-top: 80px;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
   * {
     @apply border-border outline-ring/50;
   }

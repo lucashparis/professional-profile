@@ -1,21 +1,19 @@
-import { handleClick, hasWhatsapp } from "@/utils/redirectWhatsapp";
 import { FaWhatsapp } from "react-icons/fa";
-import { useTranslation } from "react-i18next";
+import { WHATSAPP_URL } from "@/utils/whatsapp";
 
-export default function WhatsAppButton() {
-    const { t } = useTranslation();
-
-    // Without a configured number the button would do nothing.
-    if (!hasWhatsapp) return null;
+export default function WhatsAppButton({ label }: { label: string }) {
+    // Without a configured number the button would lead nowhere.
+    if (!WHATSAPP_URL) return null;
 
     return (
-        <button
-            type="button"
-            onClick={handleClick}
-            className="cursor-pointer fixed bottom-4 right-4 bg-green-500 hover:bg-green-600 text-white rounded-full p-4 shadow-lg transition-colors duration-300 z-50"
-            aria-label={t("menu.whatsapp")}
+        <a
+            href={WHATSAPP_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="fixed bottom-4 right-4 bg-green-500 hover:bg-green-600 text-white rounded-full p-4 shadow-lg transition-colors duration-300 z-50"
+            aria-label={label}
         >
             <FaWhatsapp size={28} aria-hidden="true" />
-        </button>
+        </a>
     );
 }

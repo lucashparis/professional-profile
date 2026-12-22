@@ -1,22 +1,30 @@
+"use client";
+
 import { useEffect, useId, useRef, useState } from "react";
 import Image from "next/image";
 import { ChevronDown, ChevronUp } from "lucide-react";
+import { HTML_LANG, LOCALE_PATH, type Locale } from "@/i18n/locales";
+import { saveLanguage } from "@/i18n/preference";
 
 interface LanguageSelectorProps {
-    language: string;
-    changeLanguage: (lang: string) => void;
+    lang: Locale;
+    /** Section in view, kept across the switch as a hash. */
+    section: string;
 }
 
-const LANGUAGES = [
+const LANGUAGES: { code: Locale; flag: string }[] = [
     { code: "pt", flag: "/language/brazil.png" },
     { code: "en", flag: "/language/english.png" },
 ];
 
-export default function LanguageSelector({ language, changeLanguage }: LanguageSelectorProps) {
+const hrefFor = (code: Locale, section: string) =>
+    section && section !== "home" ? `${LOCALE_PATH[code]}#${section}` : LOCALE_PATH[code];
+
+export default function LanguageSelector({ lang, section }: LanguageSelectorProps) {
     const [isOpen, setIsOpen] = useState(false);
     const rootRef = useRef<HTMLDivElement>(null);
     const listId = useId();
-    const current = LANGUAGES.find((l) => l.code === language) ?? LANGUAGES[0];
+    const current = LANGUAGES.find((l) => l.code === lang) ?? LANGUAGES[0];
 
     useEffect(() => {
         if (!isOpen) return;
@@ -59,18 +67,25 @@ export default function LanguageSelector({ language, changeLanguage }: LanguageS
                 >
                     {LANGUAGES.map(({ code, flag }) => (
                         <li key={code}>
-                            <button
-                                type="button"
-                                aria-current={code === language ? "true" : undefined}
+                            {/* A plain link: each language has its own root layout, so the switch is a full page load anyway. */}
+                            <a
+                                href={hrefFor(code, section)}
+                                hrefLang={HTML_LANG[code]}
+                                lang={HTML_LANG[code]}
+                                aria-current={code === lang ? "true" : undefined}
                                 className="flex items-center w-full px-2 py-1 hover:bg-accent hover:text-accent-foreground cursor-pointer"
-                                onClick={() => {
-                                    changeLanguage(code);
-                                    setIsOpen(false);
+                                onClick={(e) => {
+                                    // Save before the page unloads, so "/" doesn't send the visitor back to /en.
+                                    saveLanguage(code);
+                                    if (code === lang) {
+                                        e.preventDefault();
+                                        setIsOpen(false);
+                                    }
                                 }}
                             >
                                 <Image src={flag} alt="" width={26} height={20} />
                                 <span className="ml-2">{code.toUpperCase()}</span>
-                            </button>
+                            </a>
                         </li>
                     ))}
                 </ul>

@@ -5,6 +5,8 @@ const nextConfig: NextConfig = {
   agentRules: false,
   experimental: {
     agentUpgrade: false,
+    // Each language has its own root layout, so unmatched URLs need app/global-not-found.tsx.
+    globalNotFound: true,
   },
   // Inlined in server and client bundles, so both hydrate with the same value.
   env: {
