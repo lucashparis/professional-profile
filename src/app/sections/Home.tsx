@@ -27,7 +27,7 @@ export default function HomeSection({ dict }: { dict: Dictionary["home"] }) {
                         </a>
                     </Button>
                     <Button asChild className="cursor-pointer" variant="outline">
-                        <a href="/lucas-paris.pdf" download>
+                        <a href={dict.CVFile} download>
                             {dict.CVButton} <Download aria-hidden="true" />
                         </a>
                     </Button>
