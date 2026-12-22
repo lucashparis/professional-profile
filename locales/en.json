@@ -1,4 +1,24 @@
 {
+    "meta": {
+        "title": "Lucas Paris | Fullstack Developer",
+        "description": "I am Lucas Paris, a senior fullstack developer based in Cianorte, Brazil. I build scalable, efficient web solutions",
+        "shareDescription": "Professional portfolio of Lucas Paris, a senior fullstack developer based in Cianorte, Brazil.",
+        "imageAlt": "Lucas Paris - Fullstack Developer",
+        "jobTitle": "Fullstack Developer",
+        "keywords": [
+            "Fullstack Developer",
+            "Frontend Developer",
+            "Backend Developer",
+            "React Developer",
+            "Next.js Developer",
+            "Node.js Developer",
+            "Developer in Brazil",
+            "Scalable software",
+            "Lucas Paris JavaScript",
+            "Lucas Paris TypeScript",
+            "Cianorte"
+        ]
+    },
     "menu": {
         "home": "Home",
         "services": "Services",

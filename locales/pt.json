@@ -1,4 +1,24 @@
 {
+    "meta": {
+        "title": "Lucas Paris | Desenvolvedor Fullstack",
+        "description": "Sou Lucas Paris, desenvolvedor fullstack sênior em Cianorte-PR. Crio soluções escaláveis e eficientes para web",
+        "shareDescription": "Portfólio profissional de Lucas Paris, desenvolvedor fullstack sênior em Cianorte-PR.",
+        "imageAlt": "Lucas Paris - Desenvolvedor Fullstack",
+        "jobTitle": "Desenvolvedor Fullstack",
+        "keywords": [
+            "Desenvolvedor Fullstack",
+            "Desenvolvedor Frontend",
+            "Desenvolvedor Backend",
+            "Desenvolvedor React",
+            "Desenvolvedor Next.js",
+            "Desenvolvedor Node.js",
+            "Desenvolvedor Cianorte",
+            "Software escalável",
+            "Lucas Paris JavaScript",
+            "Lucas Paris TypeScript",
+            "Cianorte"
+        ]
+    },
     "menu": {
         "home": "Início",
         "services": "Serviços",
