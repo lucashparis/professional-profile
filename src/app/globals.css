@@ -40,12 +40,13 @@
   --card-foreground: oklch(0.129 0.042 264.695);
   --popover: oklch(96.7% 0.001 286.375);
   --popover-foreground: oklch(0.129 0.042 264.695);
-  --primary: oklch(0.63 0.19 24.4);
+  /* Darker than the brand red (oklch 0.63) so red text and light text on red reach WCAG AA 4.5:1. The dark theme keeps 0.63. */
+  --primary: oklch(0.55 0.19 24.4);
   --primary-foreground: oklch(0.984 0.003 247.858);
   --secondary: oklch(0.968 0.007 247.896);
   --secondary-foreground: oklch(0.208 0.042 265.755);
   --muted: oklch(0.968 0.007 247.896);
-  --muted-foreground: oklch(0.554 0.046 257.417);
+  --muted-foreground: oklch(0.52 0.046 257.417);
   --accent: oklch(0.968 0.007 247.896);
   --accent-foreground: oklch(0.208 0.042 265.755);
   --destructive: oklch(0.577 0.245 27.325);
