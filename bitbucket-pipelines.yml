@@ -1,0 +1,42 @@
+# Quality gates for pull requests and master.
+# The Free plan includes 50 build minutes a month, so everything runs in one step:
+# one container, one `npm ci` and one build. Add [skip ci] to a commit message to skip a run.
+# Keep the image tag in step with @playwright/test in package.json (it ships Node and Chromium).
+image: mcr.microsoft.com/playwright:v1.66.1-noble
+
+definitions:
+  caches:
+    npm-cache:
+      key:
+        files:
+          - package-lock.json
+      path: ~/.npm
+    next-cache: .next/cache
+  steps:
+    - step: &quality-gates
+        name: Lint, type-check, build, smoke test and Lighthouse
+        max-time: 15
+        caches:
+          - npm-cache
+          - next-cache
+        script:
+          - npm ci
+          - npm run lint
+          - npm run typecheck
+          - npm run build
+          # 360/768/1366 px: no overflow, no console errors, images load; language switch.
+          - npm run test:e2e
+          # Lighthouse on / and /en against the production build, with the budgets in lighthouserc.json.
+          - export CHROME_PATH="$(node -e "console.log(require('@playwright/test').chromium.executablePath())")"
+          - npx --yes @lhci/cli@0.18.0 autorun
+        artifacts:
+          - test-results/**
+          - .lighthouseci/reports/**
+
+pipelines:
+  pull-requests:
+    "**":
+      - step: *quality-gates
+  branches:
+    master:
+      - step: *quality-gates
