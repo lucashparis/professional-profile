@@ -1,0 +1,57 @@
+name: CI
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  quality-gates:
+    name: Lint, type-check, build, smoke test and Lighthouse
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    container:
+      # Keep the image tag in step with @playwright/test in package.json (it ships Chromium).
+      image: mcr.microsoft.com/playwright:v1.66.1-noble
+      options: --user 1001
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          cache: npm
+
+      - uses: actions/cache@v4
+        with:
+          path: .next/cache
+          key: next-${{ hashFiles('package-lock.json') }}-${{ github.sha }}
+          restore-keys: next-${{ hashFiles('package-lock.json') }}-
+
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run typecheck
+      - run: npm run build
+      - run: npm run test:e2e
+
+      - name: Lighthouse
+        run: |
+          export CHROME_PATH="$(node -e "console.log(require('@playwright/test').chromium.executablePath())")"
+          npx --yes @lhci/cli@0.18.0 autorun
+
+      - uses: actions/upload-artifact@v5
+        if: ${{ !cancelled() }}
+        with:
+          name: reports
+          path: |
+            test-results/
+            .lighthouseci/reports/
+          retention-days: 14
+          if-no-files-found: ignore
