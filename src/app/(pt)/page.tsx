@@ -1,5 +1,11 @@
 import ProfilePage from "../components/ProfilePage";
+import SavedLanguageRedirect from "../components/SavedLanguageRedirect";
 
 export default function Page() {
-  return <ProfilePage lang="pt" />;
+  return (
+    <>
+      <SavedLanguageRedirect />
+      <ProfilePage lang="pt" />
+    </>
+  );
 }

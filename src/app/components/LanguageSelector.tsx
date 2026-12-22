@@ -4,6 +4,7 @@ import { useEffect, useId, useRef, useState } from "react";
 import Image from "next/image";
 import { ChevronDown, ChevronUp } from "lucide-react";
 import { HTML_LANG, LOCALE_PATH, type Locale } from "@/i18n/locales";
+import { saveLanguage } from "@/i18n/preference";
 
 interface LanguageSelectorProps {
     lang: Locale;
@@ -74,6 +75,8 @@ export default function LanguageSelector({ lang, section }: LanguageSelectorProp
                                 aria-current={code === lang ? "true" : undefined}
                                 className="flex items-center w-full px-2 py-1 hover:bg-accent hover:text-accent-foreground cursor-pointer"
                                 onClick={(e) => {
+                                    // Save before the page unloads, so "/" doesn't send the visitor back to /en.
+                                    saveLanguage(code);
                                     if (code === lang) {
                                         e.preventDefault();
                                         setIsOpen(false);
