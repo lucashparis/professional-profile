@@ -1,4 +1,4 @@
-import { WHATSAPP_URL } from "@/utils/whatsapp";
+import { WHATSAPP_URL } from "@/constants";
 
 /** WhatsApp glyph from Font Awesome Free 5 (CC BY 4.0, https://fontawesome.com/license/free). */
 function WhatsAppIcon({ size }: { size: number }) {
@@ -10,9 +10,6 @@ function WhatsAppIcon({ size }: { size: number }) {
 }
 
 export default function WhatsAppButton({ label }: { label: string }) {
-    // Without a configured number the button would lead nowhere.
-    if (!WHATSAPP_URL) return null;
-
     return (
         <a
             href={WHATSAPP_URL}

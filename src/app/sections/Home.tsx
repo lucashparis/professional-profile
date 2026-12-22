@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { WHATSAPP_URL } from "@/utils/whatsapp";
+import { WHATSAPP_URL } from "@/constants";
 import { Download } from "lucide-react";
 import Image from "next/image";
 import type { Dictionary } from "@/i18n/dictionaries";
@@ -21,13 +21,11 @@ export default function HomeSection({ dict }: { dict: Dictionary["home"] }) {
                 </p>
 
                 <div className="flex gap-4 flex-wrap">
-                    {WHATSAPP_URL && (
-                        <Button asChild className="cursor-pointer">
-                            <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer">
-                                {dict.buttonContact}
-                            </a>
-                        </Button>
-                    )}
+                    <Button asChild className="cursor-pointer">
+                        <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer">
+                            {dict.buttonContact}
+                        </a>
+                    </Button>
                     <Button asChild className="cursor-pointer" variant="outline">
                         <a href="/lucas-paris.pdf" download>
                             {dict.CVButton} <Download aria-hidden="true" />
