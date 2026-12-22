@@ -93,7 +93,4 @@
   body {
     @apply bg-background text-foreground;
   }
-  .dark h6 {
-    @apply text-white;
-  }
 }
