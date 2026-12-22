@@ -38,7 +38,8 @@
         "description": "Desenvolvedor Fullstack Sênior com mais de 6 anos de experiência na criação de soluções web escaláveis e performáticas em ambientes B2B e B2C. Especialista em JavaScript e seus frameworks, com foco em performance, manutenibilidade e arquitetura modular. Atuação com boas práticas como Clean Code. Experiência sólida em integrações complexas, liderança técnica e planejamento de sprints ágeis. Colabora com equipes multidisciplinares, prezando por comunicação clara, entrega de valor e melhoria contínua.",
         "subDescription": "Membro ativo e criador de conteúdo para comunidade com mais de 321 mil integrantes dedicada a JavaScript e suas tecnologias.",
         "buttonContact": "Contratar",
-        "CVButton": "Baixar Currículo"
+        "CVButton": "Baixar Currículo",
+        "CVFile": "/lucas-paris.pdf"
     },
     "formation": {
         "title": "Formação Acadêmica",

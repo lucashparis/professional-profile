@@ -7,8 +7,8 @@ const VIEWPORTS = [
 ];
 
 const PAGES = [
-  { path: "/", lang: "pt-BR", heading: "Eu Sou Lucas Paris" },
-  { path: "/en", lang: "en", heading: "I am Lucas Paris" },
+  { path: "/", lang: "pt-BR", heading: "Eu Sou Lucas Paris", cv: "/lucas-paris.pdf" },
+  { path: "/en", lang: "en", heading: "I am Lucas Paris", cv: "/lucas-paris-en.pdf" },
 ];
 
 function collectConsoleErrors(page: Page) {
@@ -58,6 +58,17 @@ for (const viewport of VIEWPORTS) {
       expect(errors).toEqual([]);
     });
   }
+}
+
+for (const { path, cv } of PAGES) {
+  test(`${path} links to its own CV`, async ({ page, request }) => {
+    await page.goto(path);
+    await expect(page.locator("a[download]")).toHaveAttribute("href", cv);
+
+    const response = await request.get(cv);
+    expect(response.ok()).toBe(true);
+    expect(response.headers()["content-type"]).toBe("application/pdf");
+  });
 }
 
 test("language selector switches pages and remembers the choice", async ({ page }) => {
