@@ -1,33 +1,31 @@
+"use client";
+
 import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { Menu as MenuIcon, X } from "lucide-react";
-import { handleClick } from "@/utils/redirectWhatsapp";
+import { WHATSAPP_URL } from "@/utils/whatsapp";
 import { scrollToSection } from "@/utils/scrollToSection";
-import { useTranslation } from "react-i18next";
 import LanguageSelector from "../components/LanguageSelector";
 import { ModeToggle } from "@/components/ModeToggle";
 import { MENU_HEIGHT } from "@/constants";
-import { selectLanguage } from "@/i18nify";
+import type { Dictionary } from "@/i18n/dictionaries";
+import type { Locale } from "@/i18n/locales";
 
-export default function Menu() {
-    const { t, i18n } = useTranslation();
+const SECTION_IDS = ["home", "services", "experience", "portfolio", "feedback"] as const;
+
+interface MenuProps {
+    lang: Locale;
+    dict: Dictionary["menu"];
+}
+
+export default function Menu({ lang, dict }: MenuProps) {
     const [isOpen, setIsOpen] = useState(false);
     const [activeSection, setActiveSection] = useState("home");
-    // useTranslation re-renders on languageChanged, so read the language from i18n directly.
-    const language = i18n.resolvedLanguage ?? i18n.language ?? "pt";
 
     const toggleMenu = () => setIsOpen((prev) => !prev);
     const closeMenu = () => setIsOpen(false);
 
-    const menuItems = [
-        { label: t('menu.home'), id: "home" },
-        { label: t('menu.services'), id: "services" },
-        { label: t('menu.experience'), id: "experience" },
-        { label: t('menu.portfolio'), id: "portfolio" },
-        { label: t('menu.feedback'), id: "feedback" },
-    ];
-
-    const changeLanguage = (lang: string) => selectLanguage(lang);
+    const menuItems = SECTION_IDS.map((id) => ({ id, label: dict[id] }));
 
     useEffect(() => {
         const observer = new IntersectionObserver(
@@ -45,13 +43,12 @@ export default function Menu() {
             }
         );
 
-        menuItems.forEach((item) => {
-            const section = document.getElementById(item.id);
+        SECTION_IDS.forEach((id) => {
+            const section = document.getElementById(id);
             if (section) observer.observe(section);
         });
 
         return () => observer.disconnect();
-        // eslint-disable-next-line react-hooks/exhaustive-deps
     }, []);
 
     return (
@@ -85,19 +82,23 @@ export default function Menu() {
                         </button>
                     ))}
 
-                    <LanguageSelector language={language} changeLanguage={changeLanguage} />
-                    <ModeToggle />
+                    <LanguageSelector lang={lang} section={activeSection} />
+                    <ModeToggle label={dict.toggleTheme} />
 
-                    <Button className="cursor-pointer" onClick={handleClick}>
-                        {t('menu.contact')}
-                    </Button>
+                    {WHATSAPP_URL && (
+                        <Button asChild className="cursor-pointer">
+                            <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer">
+                                {dict.contact}
+                            </a>
+                        </Button>
+                    )}
                 </nav>
                 <div className="flex gap-2 lg:hidden">
-                    <ModeToggle />
+                    <ModeToggle label={dict.toggleTheme} />
                     <button
                         type="button"
                         onClick={toggleMenu}
-                        aria-label={isOpen ? t('menu.closeMenu') : t('menu.openMenu')}
+                        aria-label={isOpen ? dict.closeMenu : dict.openMenu}
                         aria-expanded={isOpen}
                         aria-controls="mobile-menu"
                         className="cursor-pointer"
@@ -126,17 +127,15 @@ export default function Menu() {
                         {item.label}
                     </button>
                 ))}
-                <LanguageSelector language={language} changeLanguage={changeLanguage} />
+                <LanguageSelector lang={lang} section={activeSection} />
 
-                <Button
-                    className="cursor-pointer mt-2"
-                    onClick={() => {
-                        handleClick();
-                        closeMenu();
-                    }}
-                >
-                    {t('menu.contact')}
-                </Button>
+                {WHATSAPP_URL && (
+                    <Button asChild className="cursor-pointer mt-2">
+                        <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" onClick={closeMenu}>
+                            {dict.contact}
+                        </a>
+                    </Button>
+                )}
             </div>
         </header>
     );
