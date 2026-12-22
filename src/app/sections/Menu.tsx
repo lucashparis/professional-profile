@@ -3,11 +3,10 @@
 import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { Menu as MenuIcon, X } from "lucide-react";
-import { WHATSAPP_URL } from "@/utils/whatsapp";
 import { scrollToSection } from "@/utils/scrollToSection";
 import LanguageSelector from "../components/LanguageSelector";
 import { ModeToggle } from "@/components/ModeToggle";
-import { MENU_HEIGHT } from "@/constants";
+import { MENU_HEIGHT, WHATSAPP_URL } from "@/constants";
 import type { Dictionary } from "@/i18n/dictionaries";
 import type { Locale } from "@/i18n/locales";
 
@@ -85,13 +84,11 @@ export default function Menu({ lang, dict }: MenuProps) {
                     <LanguageSelector lang={lang} section={activeSection} />
                     <ModeToggle label={dict.toggleTheme} />
 
-                    {WHATSAPP_URL && (
-                        <Button asChild className="cursor-pointer">
-                            <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer">
-                                {dict.contact}
-                            </a>
-                        </Button>
-                    )}
+                    <Button asChild className="cursor-pointer">
+                        <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer">
+                            {dict.contact}
+                        </a>
+                    </Button>
                 </nav>
                 <div className="flex gap-2 lg:hidden">
                     <ModeToggle label={dict.toggleTheme} />
@@ -129,13 +126,11 @@ export default function Menu({ lang, dict }: MenuProps) {
                 ))}
                 <LanguageSelector lang={lang} section={activeSection} />
 
-                {WHATSAPP_URL && (
-                    <Button asChild className="cursor-pointer mt-2">
-                        <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" onClick={closeMenu}>
-                            {dict.contact}
-                        </a>
-                    </Button>
-                )}
+                <Button asChild className="cursor-pointer mt-2">
+                    <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" onClick={closeMenu}>
+                        {dict.contact}
+                    </a>
+                </Button>
             </div>
         </header>
     );
