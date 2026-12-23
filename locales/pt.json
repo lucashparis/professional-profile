@@ -1,11 +1,12 @@
 {
     "meta": {
-        "title": "Lucas Paris | Desenvolvedor Fullstack",
-        "description": "Sou Lucas Paris, desenvolvedor fullstack sênior em Cianorte-PR. Crio soluções escaláveis e eficientes para web",
-        "shareDescription": "Portfólio profissional de Lucas Paris, desenvolvedor fullstack sênior em Cianorte-PR.",
-        "imageAlt": "Lucas Paris - Desenvolvedor Fullstack",
-        "jobTitle": "Desenvolvedor Fullstack",
+        "title": "Lucas Paris | Tech Lead e Desenvolvedor Fullstack",
+        "description": "Sou Lucas Paris, Tech Lead e desenvolvedor fullstack em Cianorte-PR. Trabalho com React, Next.js, Node.js, AWS e IA aplicada.",
+        "shareDescription": "Portfólio de Lucas Paris, Tech Lead e desenvolvedor fullstack em Cianorte-PR.",
+        "imageAlt": "Lucas Paris - Tech Lead e Desenvolvedor Fullstack",
+        "jobTitle": "Tech Lead",
         "keywords": [
+            "Tech Lead",
             "Desenvolvedor Fullstack",
             "Desenvolvedor Frontend",
             "Desenvolvedor Backend",
@@ -16,7 +17,9 @@
             "Software escalável",
             "Lucas Paris JavaScript",
             "Lucas Paris TypeScript",
-            "Cianorte"
+            "Cianorte",
+            "IA aplicada",
+            "Healthtech"
         ]
     },
     "menu": {
@@ -33,9 +36,9 @@
         "whatsapp": "Conversar no WhatsApp"
     },
     "home": {
-        "role": "Líder de Tecnologia",
+        "role": "Tech Lead · Desenvolvedor Fullstack",
         "i'am": "Eu Sou Lucas Paris",
-        "description": "Desenvolvedor Fullstack Sênior com mais de 6 anos de experiência na criação de soluções web escaláveis e performáticas em ambientes B2B e B2C. Especialista em JavaScript e seus frameworks, com foco em performance, manutenibilidade e arquitetura modular. Atuação com boas práticas como Clean Code. Experiência sólida em integrações complexas, liderança técnica e planejamento de sprints ágeis. Colabora com equipes multidisciplinares, prezando por comunicação clara, entrega de valor e melhoria contínua.",
+        "description": "Desenvolvo há mais de 7 anos e hoje lidero o time de tecnologia da Reufy, healthtech de gestão de clínicas. Meu forte é o frontend com React e Next.js, mas atuo do requisito ao deploy, com APIs em Node.js e infraestrutura serverless na AWS. Também coloquei IA em produção: um chatbot que agenda consultas pelo WhatsApp e um prontuário que se preenche a partir da transcrição da consulta.",
         "subDescription": "Membro ativo e criador de conteúdo para comunidade com mais de 321 mil integrantes dedicada a JavaScript e suas tecnologias.",
         "buttonContact": "Contratar",
         "CVButton": "Baixar Currículo",
@@ -47,24 +50,24 @@
             {
                 "title": "Pós-graduação em",
                 "emphasis": "Engenharia de Software",
-                "institution": "FACEC | Cursando"
+                "institution": "UMFG | 2025"
             },
             {
                 "title": "Pós-graduação em",
                 "emphasis": "Ciência de Dados",
-                "institution": "Unicesumar | 05/2025"
+                "institution": "Unicesumar | 2025"
             },
             {
                 "title": "Graduação em",
                 "emphasis": "Análise e Desenvolvimento de Sistemas",
-                "institution": "UNIPAR - Universidade Paranaense | 12/2020"
+                "institution": "UNIPAR - Universidade Paranaense | 2020"
             }
         ],
         "portfolioButton": "Ver Portfólio"
     },
     "services": {
         "title": "COMO POSSO TE AJUDAR?",
-        "subtitle": "De forma completa em todas as fases do ciclo de desenvolvimento web, entregando soluções escaláveis, performáticas e alinhadas às melhores práticas ágeis.",
+        "subtitle": "Atuo do requisito ao deploy. Estas são as frentes em que mais trabalho.",
         "items": [
             {
                 "title": "Frontend Moderno",
@@ -76,6 +79,18 @@
                 "title": "APIs & Back-end",
                 "description": "Escalável e seguro",
                 "content": "Criação de APIs REST em Node.js e Python com autenticação e boas práticas de segurança.",
+                "cta": "Ver Portfólio"
+            },
+            {
+                "title": "IA aplicada",
+                "description": "LLMs em produção",
+                "content": "Integração de modelos da Anthropic e da OpenAI em funcionalidades reais, como atendimento pelo WhatsApp, transcrição de consultas e preenchimento automático de documentos.",
+                "cta": "Ver Portfólio"
+            },
+            {
+                "title": "SaaS do zero",
+                "description": "Do discovery ao lançamento",
+                "content": "Produtos SaaS multi-tenant e white label, com painel web, vitrine otimizada para SEO e backend serverless na AWS.",
                 "cta": "Ver Portfólio"
             },
             {
@@ -105,8 +120,8 @@
         ]
     },
     "timeline": {
-        "title": "TRAGETÓRIA PROFISSIONAL",
-        "subtitle": "Transformo desafios técnicos em resultados concretos, com sistemas integrados que melhoram processos e ampliam a satisfação dos usuários.",
+        "title": "TRAJETÓRIA PROFISSIONAL",
+        "subtitle": "Onde trabalhei e o que fiz em cada lugar.",
         "button": {
             "showMore": "Exibir todas",
             "showLess": "Mostrar menos",
@@ -115,45 +130,56 @@
         },
         "experiences": [
             {
-                "date": "2023 - Atual",
-                "title": "Desenvolvedor FullStack Sênior",
+                "date": "12/2025 - Atual",
+                "title": "Tech Lead",
                 "company": "Reufy · Rio Grande do Sul",
                 "description": [
-                    "Líder no desenvolvimento de plataformas B2B e B2C voltadas para o setor da saúde, contribuindo para um aumento de 37% na eficiência operacional e melhoria da experiência do usuário, com foco em desempenho, usabilidade e confiabilidade.",
-                    "Liderança técnica do time de desenvolvimento, orientando decisões arquiteturais, promovendo o alinhamento entre as equipes de tecnologia e negócio, e garantindo a evolução contínua por meio de mentorias, sessões de pair programming e disseminação de boas práticas.",
-                    "Responsável pelas revisões de código de novas funcionalidades e ajustes, assegurando qualidade e aderência às boas práticas.",
-                    "Atuação no planejamento e mensuração de prazos, com 80% de assertividade na construção de épicos e estimativas.",
-                    "Desenvolvimento de aplicações web escaláveis com React, Angular, Node.js, TypeScript e JavaScript, resultando em mais de 100% de ganho de performance por meio de arquitetura modular e princípios de Clean Code.",
-                    "Criação de biblioteca customizada para prescrição médica integrada ao prontuário eletrônico, aumentando em 45% a adesão ao recebimento digital e otimizando o fluxo de prescrições.",
-                    "Melhoria na agenda médica, reduzindo em 32% os conflitos de agendamento e aumentando a eficiência operacional.",
-                    "Atualização contínua das tecnologias utilizadas, garantindo compatibilidade, segurança e estabilidade das aplicações.",
-                    "Implementação de um processo de onboarding dinâmico, que elevou em 55% a taxa de conclusão de cadastro para novos usuários.",
-                    "Integração com hubs de pagamento (Asaas, Reufy Pay), automatizando fluxos financeiros."
+                    "Lidero 4 desenvolvedores, além de suporte e DevOps, na plataforma de gestão de clínicas.",
+                    "Construí o backend do chatbot que agenda, remarca, cancela e cobra consultas pelo WhatsApp, com a API da Anthropic, AWS Lambda, PostgreSQL e Redis.",
+                    "Integrei o Whisper à teleconsulta: a consulta é transcrita e o prontuário chega preenchido para o médico revisar e assinar.",
+                    "Refiz o onboarding de cadastro, que passou a ter 55% mais conclusões, e levei a assertividade das estimativas a 80%."
                 ]
             },
             {
-                "date": "2022 - 2023",
-                "title": "Desenvolvedor FullStack Pleno",
-                "company": "Ciapetro Distribuidora de Combustiveis Ltda · Cianorte",
+                "date": "06/2023 - 12/2025",
+                "title": "Desenvolvedor Fullstack Sênior",
+                "company": "Reufy · Rio Grande do Sul",
                 "description": [
-                    "Análise e levantamento de requisitos, liderando a definição de mais de 10 sprints e roadmaps estratégicos que aumentaram em 27% a eficiência na entrega de projetos.",
-                    "Desenvolvimento de sistemas para o setor de distribuição de combustíveis e energia renovável, utilizando Node.js, Python, Next.js, React.js, React Native, TypeScript e JavaScript, com foco na integração de dados com plataformas ERP e BI, aumentando em 15% a precisão dos relatórios operacionais.",
-                    "Funcionalidades que elevaram a eficiência operacional em até 30%, aplicando práticas de SQL e PostgreSQL para consultas de alta performance.",
-                    "Responsável pela manutenção e evolução de aplicações do grupo, incluindo os aplicativos APP Uauh Cartões e APP Uauh Representantes, desenvolvidos com React Native, além do site institucional da marca.",
-                    "Integração de novos métodos de pagamento, resolução de falhas críticas e otimização de processos, gerando um aumento de 25% na experiência do usuário e de 15% na taxa de conversão.",
-                    "Metodologia de trabalho baseada em Scrum, com forte participação em reuniões de planejamento, review e retrospectivas."
+                    "Assumi sozinho o sistema principal da empresa, que estava havia 4 meses sem atualizações, e voltei a entregar funcionalidades nele.",
+                    "Criei uma biblioteca React para integrar a prescrição da Memed ao prontuário. A adesão à prescrição digital subiu 45%.",
+                    "Reduzi em 32% os conflitos de horário na agenda médica.",
+                    "Integrei pagamentos com split (Asaas e Reufy Pay) e videochamada com LiveKit."
                 ]
             },
             {
-                "date": "2019 - 2022",
-                "title": "Desenvolvedor FullStack Junior",
+                "date": "08/2024 - Atual",
+                "title": "Fundador e Desenvolvedor Fullstack",
+                "company": "Paris Code",
+                "description": [
+                    "Criei o Organizaí, SaaS de agenda e gestão para barbearias, salões, pet shops e clínicas de estética, que roda em white label para redes de clientes.",
+                    "Fiz o painel em React, a vitrine com autoagendamento em Next.js e o backend serverless na AWS, tudo sobre uma base de código única.",
+                    "Também desenvolvo sob demanda, como a Moderna Pass, plataforma de venda de ingressos."
+                ]
+            },
+            {
+                "date": "03/2022 - 03/2023",
+                "title": "Desenvolvedor Fullstack Pleno",
+                "company": "Ciapetro Distribuidora de Combustíveis · Cianorte",
+                "description": [
+                    "Otimizei pipelines de dados em Python e Prefect, com até 30% de ganho de eficiência.",
+                    "Integrei ERPs e sistemas internos, e os relatórios ficaram 15% mais precisos.",
+                    "Implantei Scrum num time sem ritos definidos, e a eficiência de entrega subiu 27%.",
+                    "Destravei a publicação do app em React Native, que estava bloqueada por um plugin de terceiro."
+                ]
+            },
+            {
+                "date": "03/2019 - 03/2022",
+                "title": "Suporte, Implantação e Desenvolvimento",
                 "company": "Grupo DBM de Tecnologia · Cianorte",
                 "description": [
-                    "Integrações com APIs REST e ERPs do setor têxtil, como TOTVS e Linx, automatizando sincronizações de pedidos, consultas de estoque e outras operações comerciais.",
-                    "Funcionalidades para alterações em lote, reduzindo em 40% o tempo de sincronização de dados salvos offline por representantes comerciais.",
-                    "Ativamente de implantações, visitas técnicas e treinamentos, contribuindo para uma redução de 50% no tempo médio de ativação de novos clientes.",
-                    "Versionamento e nas atualizações periódicas das aplicações, elevando a satisfação dos usuários de 42% para 80%, com base em métricas internas.",
-                    "Layouts e interfaces do sistema para facilitar fluxos de criação de novos clientes, otimizando a experiência do usuário em ambientes mobile e web."
+                    "No suporte, a satisfação dos clientes subiu de 40% para 78% em três meses.",
+                    "Na implantação, conduzi migrações de dados e a integração com TOTVS e Linx em clientes de grande porte.",
+                    "Como desenvolvedor, trabalhei no MForce (PWA) e reduzi em 40% o tempo de sincronização offline."
                 ]
             }
         ]

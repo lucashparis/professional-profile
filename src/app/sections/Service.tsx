@@ -1,6 +1,8 @@
 import { Button } from "@/components/ui/button";
 import {
+    Bot,
     Database,
+    Layers,
     Smartphone,
     Users,
     ArrowUpRight,
@@ -21,7 +23,7 @@ import {
 import { Separator } from "@/components/ui/separator";
 import type { Dictionary } from "@/i18n/dictionaries";
 
-const ICONS: LucideIcon[] = [MonitorSmartphone, Server, Smartphone, Users, Database, ChartBar];
+const ICONS: LucideIcon[] = [MonitorSmartphone, Server, Bot, Layers, Smartphone, Users, Database, ChartBar];
 
 export default function ServicesSection({ dict }: { dict: Dictionary["services"] }) {
     return (
@@ -40,7 +42,7 @@ export default function ServicesSection({ dict }: { dict: Dictionary["services"]
                     </p>
                 </div>
 
-                <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6">
                     {dict.items.map((item, index) => {
                         const Icon = ICONS[index % ICONS.length];
                         return (
