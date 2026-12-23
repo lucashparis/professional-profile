@@ -71,14 +71,14 @@
         "items": [
             {
                 "title": "Frontend Moderno",
-                "description": "Interfaces ricas e acessíveis",
-                "content": "Desenvolvimento de UIs reativas com React, Next.js e Tailwind, garantindo performance, SEO e ótima experiência do usuário.",
+                "description": "React e Next.js",
+                "content": "Interfaces em React e Next.js, com SSR quando o SEO importa e design system com MUI ou shadcn.",
                 "cta": "Ver Portfólio"
             },
             {
                 "title": "APIs & Back-end",
-                "description": "Escalável e seguro",
-                "content": "Criação de APIs REST em Node.js e Python com autenticação e boas práticas de segurança.",
+                "description": "Node.js e serverless",
+                "content": "APIs REST em Node.js, NestJS e Express, com PostgreSQL ou MongoDB e infraestrutura serverless na AWS.",
                 "cta": "Ver Portfólio"
             },
             {
@@ -95,26 +95,26 @@
             },
             {
                 "title": "Mobile & PWAs",
-                "description": "Apps responsivos",
-                "content": "Aplicações mobile-first e Progressive Web Apps que entregam uma experiência nativa em qualquer dispositivo.",
+                "description": "PWA e React Native",
+                "content": "Apps para uso em campo, como o MForce, PWA usado por representantes comerciais, e aplicativos em React Native.",
                 "cta": "Ver Portfólio"
             },
             {
-                "title": "Consultoria Técnica para time ágil",
-                "description": "Aprimoramento contínuo",
-                "content": "Apoio especializado para equipes ágeis, promovendo melhores práticas técnicas com metodologias como Scrum e Kanban, acelerando o ciclo de desenvolvimento.",
+                "title": "Consultoria para times ágeis",
+                "description": "Scrum, code review e padrões",
+                "content": "Planejamento de sprints, code review, padrões de código e implantação de Scrum em times sem ritos definidos.",
                 "cta": "Ver Portfólio"
             },
             {
                 "title": "Carga de dados",
-                "description": "Processamento eficiente",
-                "content": "Soluções para manipulação, migração e integração de grandes volumes de dados com segurança e alta performance.",
+                "description": "ETL e migração",
+                "content": "Pipelines ETL em Python e Prefect, migração de dados entre sistemas e integração com ERPs como TOTVS e Linx.",
                 "cta": "Ver Portfólio"
             },
             {
                 "title": "BI (Business Intelligence)",
-                "description": "Insights visuais",
-                "content": "Criação de dashboards interativos e gráficos dinâmicos para facilitar a análise e tomada de decisão baseada em dados.",
+                "description": "Dashboards e relatórios",
+                "content": "Dashboards gerenciais no Metabase e relatórios em SQL a partir dos dados do ERP e dos sistemas internos.",
                 "cta": "Ver Portfólio"
             }
         ]

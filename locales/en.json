@@ -71,14 +71,14 @@
         "items": [
             {
                 "title": "Modern Frontend",
-                "description": "Rich and accessible interfaces",
-                "content": "Development of reactive UIs with React, Next.js and Tailwind, ensuring performance, SEO, and great user experience.",
+                "description": "React and Next.js",
+                "content": "Interfaces in React and Next.js, with SSR when SEO matters and design systems built on MUI or shadcn.",
                 "cta": "View Portfolio"
             },
             {
                 "title": "APIs & Back-end",
-                "description": "Scalable and secure",
-                "content": "Creation of REST APIs in Node.js and Python with authentication and security best practices.",
+                "description": "Node.js and serverless",
+                "content": "REST APIs in Node.js, NestJS and Express, with PostgreSQL or MongoDB and serverless infrastructure on AWS.",
                 "cta": "View Portfolio"
             },
             {
@@ -95,26 +95,26 @@
             },
             {
                 "title": "Mobile & PWAs",
-                "description": "Responsive apps",
-                "content": "Mobile-first and Progressive Web Apps delivering a native-like experience on any device.",
+                "description": "PWA and React Native",
+                "content": "Apps for field use, such as MForce, a PWA used by sales representatives, and React Native apps.",
                 "cta": "View Portfolio"
             },
             {
-                "title": "Technical Consulting for Agile Teams",
-                "description": "Continuous improvement",
-                "content": "Specialized support for agile teams, promoting best technical practices with methodologies like Scrum and Kanban, accelerating the development cycle.",
+                "title": "Consulting for Agile Teams",
+                "description": "Scrum, code review and standards",
+                "content": "Sprint planning, code review, coding standards and introducing Scrum to teams with no defined rituals.",
                 "cta": "View Portfolio"
             },
             {
                 "title": "Data Processing",
-                "description": "Efficient processing",
-                "content": "Solutions for handling, migrating and integrating large volumes of data securely and with high performance.",
+                "description": "ETL and migration",
+                "content": "ETL pipelines in Python and Prefect, data migration between systems and integration with ERPs such as TOTVS and Linx.",
                 "cta": "View Portfolio"
             },
             {
                 "title": "BI (Business Intelligence)",
-                "description": "Visual insights",
-                "content": "Creation of interactive dashboards and dynamic charts to facilitate analysis and data-driven decision-making.",
+                "description": "Dashboards and reports",
+                "content": "Management dashboards in Metabase and SQL reports built from ERP and internal system data.",
                 "cta": "View Portfolio"
             }
         ]
